@@ -1,0 +1,217 @@
+/* A2 « Herbier fidèle » — métriques identiques au site actuel, habillage herbier. */
+:root{
+  --paper:#f4eeda; --paper2:#faf5e6; --ink:#3d3325; --muted:#7d7159;
+  --accent:#5c6e4a; --accent2:#7b3f2e; --rule:#c9bb9a; --rule2:#e5d8c6;
+}
+html{background:var(--paper);scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:'P052','Palatino Linotype',Palatino,'TeX Gyre Pagella',Georgia,serif;
+  font-size:13px;text-align:left}
+address,dl,p{padding:5px 0}
+h1,h2,h3,h4,h5,h6{font-family:inherit;font-size:15px;font-weight:bold;margin:0;padding:0}
+a{color:var(--accent);text-decoration:none}
+a:visited{color:var(--accent)}
+a:hover{color:#46543a;text-decoration:underline}
+.mq-banner{font-family:'TeX Gyre Heros','Helvetica Neue',Arial,sans-serif;font-size:11px;
+  padding:4px 12px;color:var(--muted);border-bottom:1px dashed var(--rule);background:var(--paper2)}
+.mq-banner a{color:var(--muted);text-decoration:underline}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);border:0;white-space:nowrap}
+#container{margin:0 auto;width:100%;max-width:800px}
+/* air en haut de page, esprit planche d'herbier (arbitrages 2026-12-27 :
+   64px puis 80px sur demande « encore un peu d'espace tout en haut ») */
+#pagewrapper{float:left;width:100%;padding:80px 0 23px}
+/* Dimensions (arbitrage 2026-12-27) : container 800px PARTOUT, fluide en
+   dessous (width:100% + max-width:800px). Marge de page de 23px (#page) :
+   header (logo + onglets) et contenu des listes alignés dessus — le contenu
+   ne déborde plus du header. Fiches, accueil & ma liste : colonne 640px centrée. */
+#page{padding:0 23px}
+#tabhead{position:relative}
+@media (min-width:601px){
+  body.page-fiche .maincolumn, body.page-accueil .maincolumn, body.page-maliste .maincolumn{
+    width:640px;max-width:100%;margin:0 auto}
+}
+/* logo texte (arbitrage 2026-12-27) : wordmark + tagline à la place de
+   l'image legacy — reprise du brand de la direction A (small-caps) */
+#tabhead .logo{padding:14px 0 10px}
+#tabhead .logo a{display:block;text-decoration:none}
+#tabhead .brand-name{display:block;font-size:32px;line-height:1.15;color:var(--ink);
+  font-variant:small-caps;letter-spacing:.12em}
+#tabhead .tagline{display:block;font-size:15px;font-style:italic;color:var(--muted);margin-top:3px}
+#tabhead .login{position:absolute;top:0;right:0}
+#tabhead .tabs{position:absolute;right:0;bottom:-1px}
+#tabhead .tabs table{border-collapse:collapse}
+#tabhead .tabs td{vertical-align:bottom;padding-right:0;padding-bottom:1px}
+#tabhead .tab div{background:var(--paper2);border:1px solid var(--rule);border-bottom:none;
+  padding:5px 0 4px;margin:0 1px}
+#tabhead .tab div a{padding:5px 12px;color:var(--ink);font-weight:bold;text-decoration:none}
+#tabhead .tab div a:hover{color:var(--accent2)}
+.right_tab{display:none}
+#subnav{padding:0;background:var(--paper2);border-top:1px solid var(--rule2);
+  border-bottom:1px solid var(--rule2);font-size:8px;line-height:1}
+.maincolumn{float:none;width:auto;margin:0}
+/* rythme vertical unifié (arbitrage 2026-12-27) : plus d'exceptions par page,
+   même espace en haut partout ; plus de vide en haut (esprit planche d'herbier).
+   Paragraphes non plafonnés : la largeur de lecture est portée par la colonne
+   elle-même (640px sur fiche/accueil/ma liste, 754px sur listes plantes/usages). */
+.post{margin:10px 0 0;padding:24px 0 15px}
+.post h1{border-bottom:1px solid var(--rule);padding:0 0 2px 0;font-size:24px;
+  font-weight:bold;color:var(--accent2);font-variant:small-caps;letter-spacing:.05em}
+.post h1 .latin{font-variant:normal;letter-spacing:0}
+.entry{line-height:22px}
+.entry h1{font-size:25px;font-weight:normal;border:0;padding:10px 0 0}
+.entry h2{font-size:19px;color:var(--ink);border:0;padding:10px 0 0}
+.entry h3{color:var(--accent2);font-variant:small-caps;letter-spacing:.04em}
+/* Fiche (arbitrage 2026-12-27) : titres de blocs détachés du bloc précédent
+   (30px au-dessus) mais resserrés vers leur texte (4px) ; interligne 20px sur
+   les phrases, 18px sur les dl (habitat, calendrier, pollinisation, divers) ;
+   marges UA des ul/dl neutralisées pour piloter les gaps au pixel (sinon la
+   marge 1em de l'UA domine). */
+body.page-fiche .entry{line-height:20px}
+body.page-fiche .entry ul,body.page-fiche .entry dl{margin:0}
+body.page-fiche .entry dl{padding:0;line-height:18px}
+body.page-fiche .entry h3{margin:30px 0 4px}
+body.page-fiche #known-hazards h3{margin-top:4px}
+.sidebar{float:left;margin:10px 0 0 10px;width:192px}
+.sidebar a{color:var(--muted)}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar ul li{padding:0 5px 10px 10px;text-transform:none}
+.sidebar ul li h2{border-bottom:1px solid var(--rule);padding:10px 0 0 0;font-size:13px;
+  color:var(--ink);font-variant:small-caps;letter-spacing:.05em}
+#searchform{margin:0 0 .8em;padding:0}
+#searchform input[type="text"]{width:240px;padding:6px 8px;font-family:inherit;font-size:13px;line-height:1.4;
+  border:1px solid var(--rule);background:var(--paper2);color:var(--ink)}
+#searchform input[type="submit"]{font-family:inherit;font-size:12px;padding:6px 12px;
+  border:1px solid var(--rule);background:var(--paper2);color:var(--ink);cursor:pointer;border-radius:3px}
+.entry .float{float:right;width:30%}
+#plant_uses_sidebar{float:right;margin:0 0 10px 12px;width:165px;background:var(--paper)}
+/* espace entre le trait et les tags (margin = hors bordure) : le trait
+   reste collé sous le titre, c'est le padding qui le faisait descendre */
+#plant_uses_sidebar h2{margin-bottom:6px}
+#filter_sidebar{width:160px;margin:0 0 10px 12px}
+#filters{font-size:.9em;line-height:1.35}
+#filters p{margin:.08em 0}
+#filter_info{line-height:1.5;margin:.25em 0 .15em}
+.filter-block{margin:0 0 .25em;padding:0 0 .15em;border-bottom:1px solid var(--rule2)}
+.filter-block:last-child{border-bottom:none}
+.filter-link.selected{font-weight:bold;text-decoration:underline}
+#plant_list{line-height:1.5}
+.font-size-1{font-size:10px}.font-size-2{font-size:12px}.font-size-3{font-size:14px}
+.font-size-4{font-size:17px}.font-size-5{font-size:21px}
+.font-size-6{font-size:26px;font-weight:bold}
+.plant a{color:var(--accent)}
+.latin{font-style:italic;color:var(--muted);font-weight:normal;font-size:.85em}
+.entry dt{float:left;margin-right:2%;font-weight:bold;width:125px}
+.entry dd{padding:0 0 4px 135px}
+#family-genus{font-style:italic;margin-top:7px}
+#family-genus, #common-synonyms{line-height:1.4}
+/* descriptif détaché et centré verticalement (arbitrage 2026-12-27) : 30px
+   au-dessus (synonymes présents ou non), 24px en dessous qui fusionne avec
+   les 30px du titre de bloc suivant (marges adjacentes = max) → 30px des
+   deux côtés. */
+#common-synonyms{font-style:italic;padding:0}
+#description{margin:30px 0 24px}
+#cultivation{float:left;width:50%}
+#propagation{float:left;width:50%}
+/* clear:both absorbe la marge du h3 (clearance) : l'air au-dessus de ces
+   blocs passe par un padding-top, insensible à la clearance (2026-12-27) */
+#calendar{clear:both;padding-top:30px}
+#pollinisation{clear:both;padding-top:30px}
+body.page-fiche #calendar h3,body.page-fiche #pollinisation h3{margin-top:0}
+#known-hazards{clear:both;background:#f7ece2;border:1px solid var(--accent2);padding:0 5px 5px;margin:30px 0 16px}
+#known-hazards ul{margin-bottom:0}
+.reference{padding:5px 0}
+.ref-author{font-weight:bold}
+.ref-comments{font-style:italic}
+.ref-link{color:inherit;text-decoration:none;border-bottom:1px dotted var(--accent)}
+.ref-link:hover{color:#46543a;border-bottom-style:solid}
+.usage-section{font-size:24px;font-weight:bold;color:var(--accent2);margin:1.6em 0 .5em;
+  padding:0 0 2px;border-bottom:1px solid var(--rule);font-variant:small-caps;letter-spacing:.05em}
+.usage-section:first-of-type{margin-top:.2em}
+.usage-tags{line-height:1.5;margin:0 0 .6em}
+.usage-tags .font-size-1{font-size:12px}
+.usage-tags .font-size-2{font-size:13px}
+.usage-tags .font-size-3{font-size:14px}
+.usage-tags .font-size-4{font-size:16px}
+.usage-tags .font-size-5{font-size:18px}
+.usage-tags .font-size-6{font-size:20px}
+.usage-tags a{color:var(--accent)}
+.myplants-fiche{margin:0 0 .8em}
+.myplants-toggle{text-decoration:none;font-size:1em;border:1px solid var(--accent);
+  border-radius:4px;padding:2px 10px}
+.myplants-toggle.in-list{background:var(--accent);color:var(--paper)}
+.post h1 .myplants-toggle{font-size:13px;font-variant:normal;letter-spacing:0;font-weight:normal;
+  vertical-align:middle;margin-left:14px;padding:1px 9px;white-space:nowrap}
+.mp-box{border:1px solid var(--rule);border-radius:6px;padding:.5em .8em;margin:.8em 0;
+  background:var(--paper2)}
+.mp-box p{margin:0;padding:0}
+#mp-table{border-collapse:collapse;width:100%}
+#mp-table th{border-bottom:2px solid var(--rule);padding:4px 6px;text-align:left}
+#mp-table td{padding:4px 6px;border-bottom:1px solid var(--rule2);vertical-align:middle}
+.mp-remove{color:#a00;font-size:.85em}
+/* boutons (revue globale 2026-12-28) : style herbier au lieu du style natif
+   du navigateur — submit du formulaire d'accueil et « Vider la liste » ;
+   accent-color sur les cases/radios du formulaire d'accueil */
+#assistant button[type="submit"],#mp-clear{font-family:inherit;font-size:13px;
+  padding:5px 14px;border:1px solid var(--accent);border-radius:4px;
+  background:var(--paper2);color:var(--ink);cursor:pointer}
+#assistant button[type="submit"]:hover,#mp-clear:hover{background:var(--accent);color:var(--paper)}
+#mp-clear{font-size:12px;padding:3px 12px}
+.mp-clear-row{margin:.7em 0 0;padding:0}
+#assistant input[type="radio"],#assistant input[type="checkbox"]{accent-color:var(--accent)}
+#footer{clear:both;text-align:center;color:var(--muted);font-size:11px}
+#comments-template{clear:both}
+/* sous 800px de fenêtre le container est fluide : petite marge de 12px
+   pour que le contenu ne colle pas aux bords de la fenêtre */
+@media (max-width:799px){
+  #page{padding:0 12px}
+}
+/* zone fluide 601-760px : onglets empilés sous le logo (le logo fait 500px
+   de large, il chevaucherait les onglets dans ces largeurs) */
+@media (max-width:760px){
+  #tabhead .tabs{position:static;margin-top:6px}
+}
+/* repli mobile (arbitrage 2026-12-27 : abaissé de 870px à 600px ; de 601 à
+   800px le layout desktop reste fluide, container en width:100%) */
+@media (max-width:600px){
+  #container{width:auto}
+  #pagewrapper{float:none;width:auto;padding:36px 0 12px}
+  #page{padding:0 12px}
+  .maincolumn{float:none;width:auto;margin:0}
+  .sidebar{float:none;width:auto;margin:10px 0 0}
+  .entry .float{float:none;width:auto}
+  #filter_sidebar,#plant_uses_sidebar{float:none;width:auto;margin:0 0 10px}
+  #cultivation,#propagation{float:none;width:auto}
+  #tabhead .tabs{position:static;margin-top:6px}
+  #tabhead .logo{padding:10px 0 8px}
+  #tabhead .brand-name{font-size:26px}
+  .post{padding:10px}
+  .entry dt{float:none;width:auto;margin-right:0}
+  .entry dd{padding:0 0 4px 0}
+  #searchform input[type="text"]{width:100%;box-sizing:border-box}
+  .entry.page-liste{display:flex;flex-direction:column}
+  .entry.page-liste #searchform{order:-1}
+  body.page-fiche .post{display:flex;flex-direction:column}
+  body.page-fiche .post h1{order:-1}
+}
+
+/* ===== Compléments site réel (bascule 2026-12-28) ===== */
+/* La vraie page « Ma liste » est plus riche que la maquette : barre d'outils,
+   partage par URL (?liste=), import/export, bannière, compteur, champs. */
+#mp-toolbar{margin:.8em 0}
+#mp-toolbar button,#mp-banner button,#mp-import-zone button{margin-right:.5em}
+body.page-maliste button{font-family:inherit;font-size:12px;padding:3px 12px;
+  border:1px solid var(--accent);border-radius:4px;background:var(--paper2);
+  color:var(--ink);cursor:pointer}
+body.page-maliste button:hover{background:var(--accent);color:var(--paper)}
+#mp-count{color:var(--muted)}
+#mp-banner p{margin:.3em 0;padding:0}
+#mp-import-msg{color:var(--muted)}
+.mp-url{width:100%;box-sizing:border-box;margin:.3em 0;font-family:inherit;
+  font-size:13px;padding:4px 8px;border:1px solid var(--rule);
+  background:var(--paper2);color:var(--ink)}
+.mp-tags{font-size:.9em;width:100%;max-width:100%;box-sizing:border-box;
+  font-family:inherit;padding:2px 6px;border:1px solid var(--rule2);
+  background:var(--paper2);color:var(--ink)}
+#mp-empty{border:1px solid var(--rule);border-radius:6px;padding:.5em .8em;
+  background:var(--paper2);margin:.8em 0}

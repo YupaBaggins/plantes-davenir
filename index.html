@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <title>Plantes d'Avenir</title>
+   <meta name="Description" content="Des plantes comestibles, médicinales et utiles pour un monde meilleur."/>
+   <meta name="Keywords" content="Permaculture, Flore, Plantes"/>
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+   <!-- Open Graph / partage social -->
+   <meta property="og:title" content="Plantes d'Avenir"/>
+   <meta property="og:description" content="Des plantes comestibles, médicinales et utiles pour un monde meilleur."/>
+   <meta property="og:type" content="website"/>
+   <meta property="og:locale" content="fr_FR"/>
+   <meta property="og:site_name" content="Plantes d'Avenir"/>
+   <meta name="twitter:card" content="summary"/>
+   <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+   <link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32.png"/>
+   <link rel="apple-touch-icon" href="media/favicon-180.png"/>
+   <link rel="stylesheet" href="media/css/herbier.css" type="text/css" media="screen"/>
+   
+   <script src="media/myplants.js" type="text/javascript"></script>
+</head>
+<body class="page-accueil">
+<div id="container">
+   <div id="pagewrapper"><div id="page">
+        <div id="tabhead">
+            <div class="logo" dir="ltr"><a href="index.html"><span class="brand-name">Plantes d’Avenir</span><span class="tagline">l’herbier de la flore utile</span></a></div>
+            <div class="login"></div>
+            <div class="tabs">
+        <table>
+            <tr>
+                <td class="tab tab_plants"><div><a href="plants/index.html?rating=3">Plantes</a></div></td>
+                <td class="tab tab_uses"><div><a href="uses/index.html">Usages</a></div></td>
+                <td class="tab tab_myplants"><div><a href="ma-liste.html">Ma liste</a></div></td>
+                <td class="tab tab_apropos"><div><a href="a-propos/index.html">&Agrave; propos</a></div></td>
+                <td class="tab tab_faq"><div><a href="faq/index.html">FAQ</a></div></td>
+            </tr>
+        </table>
+            </div>
+            <div class="right_tab" ></div>
+        </div>
+        <div id="subnav" class="clearfix">&nbsp;</div>
+
+      <div class="maincolumn">
+         <div class="post">
+            <h1 class="sr-only">Plantes d'Avenir</h1>
+            
+            <div class="entry ">    <p>Et si votre jardin pouvait vous offrir bien plus que quelques tomates&nbsp;?</p>
+    <p>De nombreuses plantes peuvent nous nourrir, nous soigner, parfumer, teindre nos tissus ou encore enrichir le sol. Beaucoup d'entre elles sont peu connues, alors même qu'elles sont faciles à cultiver.</p>
+    <p>Ce site vous invite à les découvrir. Vous y trouverez décrites plus de <a href='plants/index.html?rating=1&amp;nom=latin'>7400 plantes</a>, dont la plupart sont vivaces ou se ressèment spontanément, et vous pourrez identifier celles qui conviennent le mieux à votre climat et à votre sol.</p>
+    <p>Près de 170 000 données y sont consignées sur la culture, la multiplication et les usages de ces plantes, tirées d'environ 300 ouvrages, tous référencés. Au total, près de <a href='uses/index.html'>280 usages</a> sont répertoriés.</p>
+    <p>La base de données a été constituée à l'origine par Ken Fern, de <a href="https://pfaf.org">Plants for a Future</a>. Ce site en est la traduction en français.</p>
+    <form method="get" action="plants/index.html" id="assistant">
+      <fieldset style="border:1px solid #c8b98a; border-radius:6px; padding:.6em 1em; margin:.8em 0;">
+        <legend><b>Trouvez vos plantes</b></legend>
+        <p style="margin:.3em 0;"><b>O&ugrave; habitez-vous ?</b><br />
+          <label style="display:block; font-weight:normal;"><input type="radio" name="hardiness" value="7"> Montagnes et l'Est de la France <span style="color:#888;">(zone 7)</span></label>
+          <label style="display:block; font-weight:normal;"><input type="radio" name="hardiness" value="8"> Plaines et plateaux <span style="color:#888;">(zone 8)</span></label>
+          <label style="display:block; font-weight:normal;"><input type="radio" name="hardiness" value="9"> Littoral atlantique et m&eacute;diterran&eacute;en <span style="color:#888;">(zone 9)</span></label>
+          <label style="display:block; font-weight:normal;"><input type="radio" name="hardiness" value="10"> Corse et endroits tr&egrave;s abrit&eacute;s <span style="color:#888;">(zone 10)</span></label>
+          <span style="display:block; font-size:1em; color:#666; margin-top:.3em;">Astuce : si votre terrain a des endroits abrit&eacute;s du froid
+          (mur au sud, haie, cour close…), vous pouvez viser une zone au-dessus —
+          en zone 7 on plante souvent des v&eacute;g&eacute;taux de zone 8 dans un emplacement prot&eacute;g&eacute;.</span>
+        </p>
+        <p style="margin:.3em 0;"><b>Humidit&eacute; de votre sol :</b>
+          <label><input type="checkbox" name="moisture" value="D"> Sec</label>
+          <label><input type="checkbox" name="moisture" value="M"> Humide</label>
+          <label><input type="checkbox" name="moisture" value="We"> Mouill&eacute;</label>
+          <label><input type="checkbox" name="moisture" value="Wa"> En eau</label>
+        </p>
+        <p style="margin:.3em 0;"><b>pH de votre sol :</b>
+          <label><input type="checkbox" name="ph" value="A"> Acide</label>
+          <label><input type="checkbox" name="ph" value="N"> Neutre</label>
+          <label><input type="checkbox" name="ph" value="B"> Basique</label>
+        </p>
+        <!-- Defauts appliques sans etre affiches : score min 3 + noms FR.
+             Decochables dans la sidebar de la liste une fois arrive. -->
+        <input type="hidden" name="rating" value="3">
+        <p style="margin:.4em 0 .2em;"><button type="submit">Voir les plantes &rarr;</button></p>
+      </fieldset>
+    </form>
+</div>
+         </div>
+         <div id="comments-template"></div>
+      </div>
+
+      <div id="footer">
+      <div class="legal">
+<br /><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/2.0/fr/">Licence CC BY-NC-SA</a><br />
+Donn&eacute;es originales &copy; <a href='https://pfaf.org'>Plants For A Future</a> / Ken Fern — licence CC BY-NC-SA.
+<br />Site statique g&eacute;n&eacute;r&eacute; &agrave; partir des donn&eacute;es de la base PFAF traduite en fran&ccedil;ais.
+</div>
+      </div>
+   </div></div>
+</div>
+</body>
+</html>

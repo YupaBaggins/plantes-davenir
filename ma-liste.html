@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <title>Ma liste - Plantes d'Avenir</title>
+   <meta name="Description" content="Composez votre liste de plantes personnelle : tags libres, export et partage par URL. Stockage local dans votre navigateur."/>
+   <meta name="Keywords" content="Permaculture, Flore, Plantes"/>
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+   <!-- Open Graph / partage social -->
+   <meta property="og:title" content="Ma liste - Plantes d'Avenir"/>
+   <meta property="og:description" content="Composez votre liste de plantes personnelle : tags libres, export et partage par URL. Stockage local dans votre navigateur."/>
+   <meta property="og:type" content="website"/>
+   <meta property="og:locale" content="fr_FR"/>
+   <meta property="og:site_name" content="Plantes d'Avenir"/>
+   <meta name="twitter:card" content="summary"/>
+   <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+   <link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32.png"/>
+   <link rel="apple-touch-icon" href="media/favicon-180.png"/>
+   <link rel="stylesheet" href="media/css/herbier.css" type="text/css" media="screen"/>
+   
+   <script src="media/myplants.js" type="text/javascript"></script>
+</head>
+<body class="page-maliste">
+<div id="container">
+   <div id="pagewrapper"><div id="page">
+        <div id="tabhead">
+            <div class="logo" dir="ltr"><a href="index.html"><span class="brand-name">Plantes d’Avenir</span><span class="tagline">l’herbier de la flore utile</span></a></div>
+            <div class="login"></div>
+            <div class="tabs">
+        <table>
+            <tr>
+                <td class="tab tab_plants"><div><a href="plants/index.html?rating=3">Plantes</a></div></td>
+                <td class="tab tab_uses"><div><a href="uses/index.html">Usages</a></div></td>
+                <td class="tab tab_myplants"><div><a href="ma-liste.html">Ma liste</a></div></td>
+                <td class="tab tab_apropos"><div><a href="a-propos/index.html">&Agrave; propos</a></div></td>
+                <td class="tab tab_faq"><div><a href="faq/index.html">FAQ</a></div></td>
+            </tr>
+        </table>
+            </div>
+            <div class="right_tab" ></div>
+        </div>
+        <div id="subnav" class="clearfix">&nbsp;</div>
+
+      <div class="maincolumn">
+         <div class="post">
+            <h1>Ma liste de plantes</h1>
+            
+            <div class="entry "><p>Votre liste personnelle de plantes, enregistrée <b>dans ce
+navigateur</b> (localStorage) — aucun compte, aucune donnée envoyée sur un
+serveur. Pour préparer ses achats, son jardin ou une sortie de cueillette.</p>
+<div id="mp-warning" class="mp-box" style="display:none; border-color:#c00; color:#c00;">
+Attention : le stockage local de votre navigateur est indisponible (navigation
+privée ou réglages restrictifs). La liste fonctionnera mais <b>ne sera pas
+conservée</b> après la fermeture de la page.</div>
+<div id="mp-banner" class="mp-box" style="display:none;">
+<p><b>Liste partagée.</b> <span id="mp-banner-text"></span></p>
+<p>
+<button id="mp-banner-add" type="button">Ajouter à ma liste</button>
+<button id="mp-banner-replace" type="button">Remplacer ma liste</button>
+<button id="mp-banner-ignore" type="button">Ignorer</button>
+</p>
+</div>
+<div id="mp-toolbar">
+<button id="mp-export-btn" type="button">Exporter / partager</button>
+<button id="mp-import-btn" type="button">Importer une liste</button>
+<button id="mp-clear-btn" type="button">Tout vider</button>
+<span id="mp-count" style="margin-left:.8em; color:#666;"></span>
+</div>
+<div id="mp-export-zone" class="mp-box" style="display:none;">
+<p>Copiez cette URL : elle contient votre liste (plantes + tags). Toute
+personne qui l'ouvre pourra l'importer chez elle.</p>
+<input type="text" id="mp-export-url" class="mp-url" readonly="readonly" />
+</div>
+<div id="mp-import-zone" class="mp-box" style="display:none;">
+<p>Collez l'URL d'une liste partagée (ou sa seule partie <code>?liste=…</code>) :</p>
+<input type="text" id="mp-import-url" class="mp-url" />
+<p><button id="mp-import-go" type="button">Importer</button>
+<span id="mp-import-msg" style="margin-left:.6em;"></span></p>
+</div>
+<table id="mp-table" style="display:none;">
+<thead><tr><th style="text-align:left;">Plante</th><th style="text-align:left;">Mes tags</th><th></th></tr></thead>
+<tbody id="mp-rows"></tbody>
+</table>
+<p id="mp-empty" style="display:none;">Votre liste est vide. Parcourez
+<a href="plants/index.html">les plantes</a>, ouvrez une fiche et cliquez sur
+« + Ajouter à ma liste » en tête de fiche.</p>
+<script src="plants/data.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+(function(){
+  function $(id){ return document.getElementById(id); }
+  // Index slug -> entrée de data.js (mêmes données que la liste des plantes).
+  var bySlug = {};
+  (window.__PLANTS_DATA__ || []).forEach(function(p){
+    bySlug[MyPlants.slugOf(p)] = p;
+  });
+
+  function render(){
+    var o = MyPlants.all();
+    var slugs = Object.keys(o);
+    $('mp-count').textContent = slugs.length
+      ? slugs.length + ' plante' + (slugs.length > 1 ? 's' : '') : '';
+    $('mp-empty').style.display = slugs.length ? 'none' : '';
+    $('mp-table').style.display = slugs.length ? '' : 'none';
+    // Tri alphabétique français sur le nom affiché (FR sinon latin) ;
+    // repli sur le slug pour les fiches absentes de cette version du site.
+    slugs.sort(function(a, b){
+      var pa = bySlug[a], pb = bySlug[b];
+      var ka = MyPlants.norm(pa ? (pa.c || pa.l) : a);
+      var kb = MyPlants.norm(pb ? (pb.c || pb.l) : b);
+      return ka < kb ? -1 : (ka > kb ? 1 : 0);
+    });
+    $('mp-rows').innerHTML = slugs.map(function(slug){
+      var p = bySlug[slug];
+      var cell;
+      if(p){
+        cell = '<a href="plants/' + MyPlants.esc(slug) + '.html">'
+          + MyPlants.esc(p.c || p.l) + '</a>'
+          + (p.c ? ' <span class="latin">(' + MyPlants.esc(p.l) + ')</span>' : '');
+      } else {
+        cell = '<span style="color:#999;" title="Fiche absente de cette version du site">'
+          + MyPlants.esc(slug) + ' (introuvable)</span>';
+      }
+      return '<tr><td>' + cell + '</td>'
+        + '<td><input type="text" class="mp-tags" data-slug="' + MyPlants.esc(slug)
+        + '" value="' + MyPlants.esc(o[slug] || '')
+        + '" placeholder="tags : mon-jardin, à trouver…" size="20" /></td>'
+        + '<td><a href="#" class="mp-remove" data-slug="' + MyPlants.esc(slug)
+        + '" title="Retirer de ma liste">retirer</a></td></tr>';
+    }).join('');
+  }
+
+  function importObj(obj, mode){
+    var n = Object.keys(obj).length;
+    if(!n) return 0;
+    if(mode === 'replace') MyPlants.replace(obj); else MyPlants.merge(obj);
+    render();
+    return n;
+  }
+  function cleanURL(){
+    try { history.replaceState(null, '', location.pathname); } catch(e){ /* file:// */ }
+  }
+
+  function init(){
+    // Retirer une plante (délégation : les lignes sont reconstruites à chaque render)
+    $('mp-rows').addEventListener('click', function(e){
+      var t = e.target;
+      if(t.classList && t.classList.contains('mp-remove')){
+        e.preventDefault();
+        MyPlants.remove(t.getAttribute('data-slug'));
+        render();
+      }
+    });
+    // Tags libres : sauvegarde au change (blur / Entrée), comme le legacy
+    $('mp-rows').addEventListener('change', function(e){
+      var t = e.target;
+      if(t.classList && t.classList.contains('mp-tags')){
+        MyPlants.setTags(t.getAttribute('data-slug'), t.value);
+      }
+    });
+    // Export : affiche l'URL de partage dans un champ sélectionnable
+    $('mp-export-btn').addEventListener('click', function(){
+      var z = $('mp-export-zone');
+      var show = z.style.display === 'none';
+      z.style.display = show ? '' : 'none';
+      if(show){
+        var u = $('mp-export-url');
+        u.value = MyPlants.exportURL();
+        u.focus(); u.select();
+      }
+    });
+    // Import depuis une URL collée
+    $('mp-import-btn').addEventListener('click', function(){
+      var z = $('mp-import-zone');
+      z.style.display = z.style.display === 'none' ? '' : 'none';
+    });
+    $('mp-import-go').addEventListener('click', function(){
+      var obj = MyPlants.parseImport($('mp-import-url').value);
+      var n = importObj(obj, 'merge');
+      $('mp-import-msg').textContent = n
+        ? n + ' plante(s) importée(s).' : 'Aucune plante trouvée dans ce texte.';
+      if(n){ $('mp-import-url').value = ''; cleanURL(); }
+    });
+    // Vidage complet (confirmation)
+    $('mp-clear-btn').addEventListener('click', function(){
+      if(MyPlants.count() &&
+         confirm('Vider toute votre liste (' + MyPlants.count() + ' plantes) ?')){
+        MyPlants.clear(); render();
+      }
+    });
+    // Bannière : une liste est présente dans l'URL (?liste=…)
+    var incoming = MyPlants.parseImport(location.search);
+    var nIn = Object.keys(incoming).length;
+    if(nIn){
+      var b = $('mp-banner');
+      b.style.display = '';
+      $('mp-banner-text').textContent = 'Cette URL contient une liste de '
+        + nIn + ' plante' + (nIn > 1 ? 's' : '') + '.';
+      $('mp-banner-add').addEventListener('click', function(){
+        importObj(incoming, 'merge'); b.style.display = 'none'; cleanURL();
+      });
+      $('mp-banner-replace').addEventListener('click', function(){
+        if(confirm('Remplacer votre liste actuelle par celle de cette URL ?')){
+          importObj(incoming, 'replace');
+        }
+        b.style.display = 'none'; cleanURL();
+      });
+      $('mp-banner-ignore').addEventListener('click', function(){
+        b.style.display = 'none'; cleanURL();
+      });
+    }
+    render();
+  }
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', init);
+  } else { init(); }
+})();
+
+</script>
+</div>
+         </div>
+         <div id="comments-template"></div>
+      </div>
+
+      <div id="footer">
+      <div class="legal">
+<br /><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/2.0/fr/">Licence CC BY-NC-SA</a><br />
+Donn&eacute;es originales &copy; <a href='https://pfaf.org'>Plants For A Future</a> / Ken Fern — licence CC BY-NC-SA.
+<br />Site statique g&eacute;n&eacute;r&eacute; &agrave; partir des donn&eacute;es de la base PFAF traduite en fran&ccedil;ais.
+</div>
+      </div>
+   </div></div>
+</div>
+</body>
+</html>
