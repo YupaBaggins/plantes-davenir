@@ -1,0 +1,144 @@
+{
+  "profile": "data-package",
+  "name": "plantes-davenir",
+  "title": "Plantes d'Avenir — base PFAF traduite en français",
+  "version": "1.0.0",
+  "description": "Base de 7417 plantes utiles (comestibles, médicinales, autres usages) : données PFAF (Plants For A Future, Ken Fern) traduites en français. Publication ALLÉGÉE : export fidèle plants.jsonl.gz (une fiche JSON par ligne) ; l'export SQLite (SQL + plein texte) n'est pas inclus mais se régénère avec data-builder/build_package.py (sans --no-sqlite).",
+  "created": "2026-12-27T16:07:55Z",
+  "licenses": [
+    {
+      "name": "CC-BY-NC-SA-2.0-FR",
+      "title": "Creative Commons Attribution-NonCommercial-ShareAlike 2.0 France",
+      "path": "LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Plants For A Future (PFAF) — Ken Fern, données originales",
+      "path": "https://pfaf.org"
+    },
+    {
+      "title": "Traduction française — projet Plantes d'Avenir",
+      "path": "plantes-davenir-db/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "plants-jsonl",
+      "path": "plants.jsonl.gz",
+      "format": "jsonl",
+      "description": "Export complet et fidèle : 7417 fiches JSON (compact UTF-8), une par ligne, triées par slug.",
+      "bytes": 6675295,
+      "hash": "sha256:d0cdcacd5781791284cf96d1c44fa29b0adbd971e3247215dc1324d6caf2126a",
+      "mediatype": "application/gzip"
+    },
+    {
+      "name": "plant-schema",
+      "path": "plant.schema.json",
+      "format": "json-schema",
+      "description": "JSON Schema draft 2020-12 d'une fiche (conventions absent/null/vide documentées).",
+      "bytes": 10795,
+      "hash": "sha256:a1af6a02364e8e6d2305def70f63e3a962e64dc00bf51523a20b97302300b99d",
+      "mediatype": "application/schema+json"
+    },
+    {
+      "name": "references",
+      "path": "references.json",
+      "format": "json",
+      "description": "Références bibliographiques (ids stables, entrée \"K\" = Ken Fern comm. pers.).",
+      "bytes": 88488,
+      "hash": "sha256:aee32f94afc1718440839a32b3264e7f92a1cb5f7ec911936af1fc092e167e97"
+    },
+    {
+      "name": "use-tags",
+      "path": "use_tags.json",
+      "format": "json",
+      "description": "Tags d'usage (slug, type E/M/O, nom FR, description, occurrences).",
+      "bytes": 51065,
+      "hash": "sha256:b4e7b158de55fd9b94018be731af7d50669f1f9f35f4e98d2157690afbd35724"
+    },
+    {
+      "name": "readme",
+      "path": "README.md",
+      "format": "text/markdown",
+      "description": "Guide humains et IA locales.",
+      "bytes": 10538,
+      "hash": "sha256:bfe9a658d4f52007d04b0dba8a4748b3a2ef358bb75a2accfa7f39b8939bbcaf"
+    },
+    {
+      "name": "changelog",
+      "path": "CHANGELOG.md",
+      "format": "text/markdown",
+      "description": "Historique des versions.",
+      "bytes": 2926,
+      "hash": "sha256:7ea9db67668bd31889132b10b50ad205f2e1633fb9f2a0b2174b76937b68fee4"
+    },
+    {
+      "name": "license",
+      "path": "LICENSE",
+      "format": "text/plain",
+      "description": "Licence CC BY-NC-SA 2.0 FR + attribution.",
+      "bytes": 1956,
+      "hash": "sha256:a9a43315204230780e9518cc94799cf532f65a64ed283663fcc7d9015c097659"
+    }
+  ],
+  "x-provenance": {
+    "source_of_truth": "plantes-davenir-db/ (un JSON par plante)",
+    "source_version": "1.0.0",
+    "source_generated_at": "2026-12-27T17:06:31",
+    "dump_source": "djpfaf-20100606.sql (dump du 2010-06-06 utilisé pour CETTE génération)",
+    "pivot": "migration/out/pfaf.sqlite (atelier de migration)",
+    "traduction_fr": "100 % des phrases (74 614 : legacy + glossaire + LLM Mistral)",
+    "generator": "data-builder/build_package.py",
+    "notes": {
+      "[K]": "Ken Fern, communication personnelle (pas de référence bibliographique) — entrée fictive \"K\" dans references.json",
+      "refs": "les numéros [n] dans les textes sont les ids stables de references.json ; pas de renumérotation dans les extraits"
+    }
+  },
+  "x-conventions": {
+    "slugs": "stables : nom latin minuscule, espaces -> tirets ; clé primaire",
+    "references": "ids stables de references.json, écrits [n] dans les textes ; [K] = Ken Fern comm. pers.",
+    "empty_values": "champ absent != null != \"\" ; hardiness_zone=0 et height_m/width_m=0 = non renseigné (sentinelles legacy) ; dans SQLite, null et absent deviennent NULL dans les colonnes aplaties — la distinction fine est dans data/jsonl"
+  },
+  "x-verification": {
+    "description": "Export relu depuis le fichier et contrôlé : schéma, slugs uniques et triés, références et tags résolus, copies conformes de la source, checksums.",
+    "all_ok": true,
+    "checks": [
+      {
+        "name": "jsonl: fiches lisibles",
+        "ok": true,
+        "detail": "7417 lignes, 7417 slugs uniques"
+      },
+      {
+        "name": "jsonl: tri par slug",
+        "ok": true,
+        "detail": "7417 fiches"
+      },
+      {
+        "name": "schéma : checks structurels des fiches",
+        "ok": true,
+        "detail": "7417 fiches vérifiées"
+      },
+      {
+        "name": "références citées toutes résolues",
+        "ok": true,
+        "detail": "74 ids utilisés"
+      },
+      {
+        "name": "tags utilisés tous résolus",
+        "ok": true,
+        "detail": "278 tags utilisés"
+      },
+      {
+        "name": "references.json copie conforme de la source",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "use_tags.json copie conforme de la source",
+        "ok": true,
+        "detail": ""
+      }
+    ]
+  }
+}

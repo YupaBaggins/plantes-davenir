@@ -1,0 +1,1948 @@
+[
+  {
+    "slug": "adhesive",
+    "type": "O",
+    "name": "Adhésif",
+    "description": "colles",
+    "occurences": 62
+  },
+  {
+    "slug": "alcohol",
+    "type": "O",
+    "name": "Alcool",
+    "description": "utilisé comme carburant, etc. (ne peut pas se boire)",
+    "occurences": 5
+  },
+  {
+    "slug": "baby-care",
+    "type": "O",
+    "name": "Soins des bébés",
+    "description": "utilisées comme substituts pour des articles tels que les couches",
+    "occurences": 14
+  },
+  {
+    "slug": "basketry",
+    "type": "O",
+    "name": "Vannerie",
+    "description": "utilisées pour fabriquer des paniers et autres objets comme des chaises",
+    "occurences": 196
+  },
+  {
+    "slug": "beads",
+    "type": "O",
+    "name": "Perles",
+    "description": "utilisées pour les colliers, etc.",
+    "occurences": 24
+  },
+  {
+    "slug": "bedding",
+    "type": "O",
+    "name": "Paillasse",
+    "description": "utilisées comme revêtement pour dormir ou pour déposer des fruits, etc",
+    "occurences": 15
+  },
+  {
+    "slug": "besom",
+    "type": "O",
+    "name": "Balai",
+    "description": "type de balai",
+    "occurences": 5
+  },
+  {
+    "slug": "biomass",
+    "type": "O",
+    "name": "Biomasse",
+    "description": "fournit une grande quantité de matière végétale pouvant être convertie en carburant, etc",
+    "occurences": 74
+  },
+  {
+    "slug": "blotting-paper",
+    "type": "O",
+    "name": "Papier absorbant",
+    "description": "utilisée pour fabriquer du papier absorbant",
+    "occurences": 1
+  },
+  {
+    "slug": "bottles",
+    "type": "O",
+    "name": "Bouteilles",
+    "description": "peuvent être utilisées à la place de bouteilles",
+    "occurences": 1
+  },
+  {
+    "slug": "broom",
+    "type": "O",
+    "name": "Balai",
+    "description": "utilisée pour balayer le sol, etc",
+    "occurences": 36
+  },
+  {
+    "slug": "brush",
+    "type": "O",
+    "name": "Brosse",
+    "description": "utilisée pour nettoyer les vêtements, comme pinceau, etc",
+    "occurences": 22
+  },
+  {
+    "slug": "buttons",
+    "type": "O",
+    "name": "Boutons",
+    "description": "utilisées comme boutons (hors fabrication en bois)",
+    "occurences": 8
+  },
+  {
+    "slug": "charcoal",
+    "type": "O",
+    "name": "Charbon",
+    "description": "utilisée comme combustible, pour le dessin, désodorisant, filtre, engrais, etc",
+    "occurences": 72
+  },
+  {
+    "slug": "cleanser",
+    "type": "O",
+    "name": "Nettoyant",
+    "description": "pour divers matériaux",
+    "occurences": 21
+  },
+  {
+    "slug": "compost",
+    "type": "O",
+    "name": "Compost",
+    "description": "plantes utilisées pour activer les composts, produisant de la biomasse à composter, en tant que compost instantané, etc.",
+    "occurences": 50
+  },
+  {
+    "slug": "containers",
+    "type": "O",
+    "name": "Récipients",
+    "description": "comme les calebasses, utilisées comme récipients (hors paniers et récipients en bois)",
+    "occurences": 15
+  },
+  {
+    "slug": "cork",
+    "type": "O",
+    "name": "Liège",
+    "description": "plantes utilisées comme substitut de liège (isolation, retardateur de feu, bouchons, etc)",
+    "occurences": 14
+  },
+  {
+    "slug": "cosmetic",
+    "type": "O",
+    "name": "Cosmétique",
+    "description": "utilisée pour améliorer l’apparence physique",
+    "occurences": 63
+  },
+  {
+    "slug": "cotton-wool",
+    "type": "O",
+    "name": "Coton hydrophile",
+    "description": "utilisées comme substitut de coton hydrophile",
+    "occurences": 1
+  },
+  {
+    "slug": "darning-ball",
+    "type": "O",
+    "name": "Boule à rapiécer",
+    "description": "",
+    "occurences": 1
+  },
+  {
+    "slug": "deodorant",
+    "type": "O",
+    "name": "Déodorant",
+    "description": "plante parfumée utilisée sur le corps pour masquer les odeurs humaines",
+    "occurences": 8
+  },
+  {
+    "slug": "disinfectant",
+    "type": "O",
+    "name": "Désinfectant",
+    "description": "utilisées pour désinfecter",
+    "occurences": 7
+  },
+  {
+    "slug": "dye",
+    "type": "O",
+    "name": "Teinture",
+    "description": "fournissent des colorants",
+    "occurences": 1169
+  },
+  {
+    "slug": "edible-chocolate",
+    "type": "E",
+    "name": "Chocolat",
+    "description": "substituts de chocolat",
+    "occurences": 8
+  },
+  {
+    "slug": "edible-coffee",
+    "type": "E",
+    "name": "Café",
+    "description": "substituts de café",
+    "occurences": 226
+  },
+  {
+    "slug": "edible-colouring",
+    "type": "E",
+    "name": "Colorant",
+    "description": "colorants comestibles",
+    "occurences": 49
+  },
+  {
+    "slug": "edible-condiment",
+    "type": "E",
+    "name": "Condiment",
+    "description": "plantes utilisées comme aromates, herbes, épices ou condiments",
+    "occurences": 552
+  },
+  {
+    "slug": "edible-curdling-agent",
+    "type": "E",
+    "name": "Coagulant",
+    "description": "utilisées pour faire cailler le lait de soja dans la fabrication de fromage",
+    "occurences": 17
+  },
+  {
+    "slug": "edible-drink",
+    "type": "E",
+    "name": "Boisson",
+    "description": "excepté les infusions et substituts de sève et de café",
+    "occurences": 129
+  },
+  {
+    "slug": "edible-egg",
+    "type": "E",
+    "name": "Oeuf",
+    "description": "substituts d'oeufs",
+    "occurences": 5
+  },
+  {
+    "slug": "edible-flowers",
+    "type": "E",
+    "name": "Fleurs",
+    "description": "",
+    "occurences": 685
+  },
+  {
+    "slug": "edible-fruit",
+    "type": "E",
+    "name": "Fruits",
+    "description": "",
+    "occurences": 1721
+  },
+  {
+    "slug": "edible-gelatine",
+    "type": "E",
+    "name": "Gélatine",
+    "description": "c'est à dire des substituts",
+    "occurences": 3
+  },
+  {
+    "slug": "edible-gum",
+    "type": "E",
+    "name": "Pâte à macher",
+    "description": "peut être mâchée comme chewing-gum ou utilisée comme édulcorant ou épaississant",
+    "occurences": 131
+  },
+  {
+    "slug": "edible-inner-bark",
+    "type": "E",
+    "name": "Aubier",
+    "description": "écorce située juste sous l’écorce externe des arbres et arbustes",
+    "occurences": 141
+  },
+  {
+    "slug": "edible-leaves",
+    "type": "E",
+    "name": "Feuilles",
+    "description": "",
+    "occurences": 2450
+  },
+  {
+    "slug": "edible-manna",
+    "type": "E",
+    "name": "Manne",
+    "description": "substance sucrée exsudant naturellement de certaines plantes, généralement des tiges",
+    "occurences": 40
+  },
+  {
+    "slug": "edible-milk",
+    "type": "E",
+    "name": "Lait",
+    "description": "fabriqué à partir de plantes",
+    "occurences": 8
+  },
+  {
+    "slug": "edible-nectar",
+    "type": "E",
+    "name": "Néctar",
+    "description": "produit avec tellement d'abondance par certaines fleurs qu'il peut être facilement récolté",
+    "occurences": 30
+  },
+  {
+    "slug": "edible-oil",
+    "type": "E",
+    "name": "Huile",
+    "description": "",
+    "occurences": 240
+  },
+  {
+    "slug": "edible-pectin",
+    "type": "E",
+    "name": "Péctine",
+    "description": "substance utilisée pour épaissir les confitures et comme milieu de culture en laboratoire",
+    "occurences": 13
+  },
+  {
+    "slug": "edible-pollen",
+    "type": "E",
+    "name": "Pollen",
+    "description": "",
+    "occurences": 18
+  },
+  {
+    "slug": "edible-root",
+    "type": "E",
+    "name": "Racine",
+    "description": "inclut bulbes, cormes, tubercules, rhizomes, etc",
+    "occurences": 1183
+  },
+  {
+    "slug": "edible-rutin",
+    "type": "E",
+    "name": "Rutine",
+    "description": "souvent utilisée comme complément alimentaire",
+    "occurences": 18
+  },
+  {
+    "slug": "edible-salt",
+    "type": "E",
+    "name": "Sel",
+    "description": "produit un substitut de sel",
+    "occurences": 17
+  },
+  {
+    "slug": "edible-sap",
+    "type": "E",
+    "name": "Sève",
+    "description": "généralement issue d’arbres et utilisée comme boisson",
+    "occurences": 80
+  },
+  {
+    "slug": "edible-seed",
+    "type": "E",
+    "name": "Graines",
+    "description": "inclut noix, céréales, pois et haricots",
+    "occurences": 1329
+  },
+  {
+    "slug": "edible-seedpod",
+    "type": "E",
+    "name": "Gousse",
+    "description": "les graines se trouvent dans des gousses comme pour les haricots",
+    "occurences": 118
+  },
+  {
+    "slug": "edible-stabilizer",
+    "type": "E",
+    "name": "Stabilisant",
+    "description": "souvent une gomme, pourrait être incluse ici",
+    "occurences": 1
+  },
+  {
+    "slug": "edible-stem",
+    "type": "E",
+    "name": "Tige",
+    "description": "souvent en transition avec les feuilles",
+    "occurences": 342
+  },
+  {
+    "slug": "edible-sweetener",
+    "type": "E",
+    "name": "Adoucissant",
+    "description": "inclus les substituts de sucre",
+    "occurences": 80
+  },
+  {
+    "slug": "edible-tea",
+    "type": "E",
+    "name": "Infusion",
+    "description": "diverses tisanes pouvant remplacer le thé, ainsi que le thé véritable",
+    "occurences": 626
+  },
+  {
+    "slug": "essential",
+    "type": "O",
+    "name": "Huiles essentielles",
+    "description": "huiles essentielles utilisées en parfumerie, médecine, solvants pour peinture, répulsifs d’insectes, etc",
+    "occurences": 286
+  },
+  {
+    "slug": "fencing",
+    "type": "O",
+    "name": "Clotures",
+    "description": "utilisées pour délimiter des espaces",
+    "occurences": 1
+  },
+  {
+    "slug": "fertilizer",
+    "type": "O",
+    "name": "Engrais",
+    "description": "fournit un aliment végétal concentré et solide",
+    "occurences": 3
+  },
+  {
+    "slug": "fibre",
+    "type": "O",
+    "name": "Fibre",
+    "description": "utilisée pour fabriquer tissu, corde, papier, etc",
+    "occurences": 292
+  },
+  {
+    "slug": "filter",
+    "type": "O",
+    "name": "Filtre",
+    "description": "utilisée pour filtrer les particules dans les liquides",
+    "occurences": 2
+  },
+  {
+    "slug": "fire-retardant",
+    "type": "O",
+    "name": "Retardateur de feu",
+    "description": "ne brûle pas facilement et peut limiter la propagation des incendies",
+    "occurences": 10
+  },
+  {
+    "slug": "friction-sticks",
+    "type": "O",
+    "name": "Bâtons à friction",
+    "description": "utilisés pour allumer des feux sans allumettes",
+    "occurences": 5
+  },
+  {
+    "slug": "fruit-ripening",
+    "type": "O",
+    "name": "Mûrissant de fruits",
+    "description": "substances favorisant la maturation prématurée ou rapide des fruits",
+    "occurences": 2
+  },
+  {
+    "slug": "fuel",
+    "type": "O",
+    "name": "Carburant",
+    "description": "généralement du bois ou des matériaux végétaux mentionnés comme bons combustibles",
+    "occurences": 199
+  },
+  {
+    "slug": "fungicide",
+    "type": "O",
+    "name": "Fongicide",
+    "description": "arrête la croissance ou tue les champignons",
+    "occurences": 34
+  },
+  {
+    "slug": "furniture",
+    "type": "O",
+    "name": "Mobilier",
+    "description": "quelques usages divers ne rentrant pas dans d’autres catégories",
+    "occurences": 2
+  },
+  {
+    "slug": "green-manure",
+    "type": "O",
+    "name": "Engrais vert",
+    "description": "plantes à croissance rapide pour augmenter la fertilité du sol",
+    "occurences": 58
+  },
+  {
+    "slug": "ground-cover",
+    "type": "O",
+    "name": "Couverture de sol",
+    "description": "généralement des plantes basses cultivées avec d’autres pour empêcher la pousse des mauvaises herbes",
+    "occurences": 433
+  },
+  {
+    "slug": "gum",
+    "type": "O",
+    "name": "Gomme",
+    "description": "large gamme d’usages comme stabilisants, émulsifiants, épaississants, adhésifs, etc",
+    "occurences": 83
+  },
+  {
+    "slug": "hair",
+    "type": "O",
+    "name": "Cheveux",
+    "description": "utilisées comme shampoings, toniques, pour traiter la calvitie, etc",
+    "occurences": 119
+  },
+  {
+    "slug": "hedge",
+    "type": "O",
+    "name": "Haie",
+    "description": "utilisées pour former des haies",
+    "occurences": 399
+  },
+  {
+    "slug": "herbicide",
+    "type": "O",
+    "name": "Herbicide",
+    "description": "plantes ou extraits végétaux inhibant la croissance d’autres plantes",
+    "occurences": 86
+  },
+  {
+    "slug": "incense",
+    "type": "O",
+    "name": "Encens",
+    "description": "plantes aromatiques brûlées pour dégager une odeur agréable, repousser les insectes et désinfecter",
+    "occurences": 88
+  },
+  {
+    "slug": "ink",
+    "type": "O",
+    "name": "Encre",
+    "description": "utilisées pour fabriquer de l’encre",
+    "occurences": 41
+  },
+  {
+    "slug": "insecticide",
+    "type": "O",
+    "name": "Insecticide",
+    "description": "tue les insectes",
+    "occurences": 139
+  },
+  {
+    "slug": "insulation",
+    "type": "O",
+    "name": "Isolation",
+    "description": "fournit une isolation contre les extrêmes de température, le bruit ou l’électricité",
+    "occurences": 25
+  },
+  {
+    "slug": "kindling",
+    "type": "O",
+    "name": "Allume-feu",
+    "description": "matière végétale facile à enflammer pour démarrer un feu",
+    "occurences": 5
+  },
+  {
+    "slug": "lacquer",
+    "type": "O",
+    "name": "Vernis",
+    "description": "type de vernis",
+    "occurences": 6
+  },
+  {
+    "slug": "latex",
+    "type": "O",
+    "name": "Latex",
+    "description": "source de caoutchouc",
+    "occurences": 63
+  },
+  {
+    "slug": "leather",
+    "type": "O",
+    "name": "Cuir",
+    "description": "substituts",
+    "occurences": 3
+  },
+  {
+    "slug": "lighting",
+    "type": "O",
+    "name": "Eclairage",
+    "description": "utilisées comme torches, etc. voir aussi Huile et Cire",
+    "occurences": 18
+  },
+  {
+    "slug": "lining",
+    "type": "O",
+    "name": "Doublure",
+    "description": "utilisées pour doubler boîtes, paniers, etc. afin de transporter des objets fragiles en toute sécurité",
+    "occurences": 10
+  },
+  {
+    "slug": "liquid-feed",
+    "type": "O",
+    "name": "Engrais liquide",
+    "description": "utilisées pour fabriquer un engrais liquide",
+    "occurences": 29
+  },
+  {
+    "slug": "litmus",
+    "type": "O",
+    "name": "Tornasol",
+    "description": "utilisée pour tester si une substance est acide ou alcaline",
+    "occurences": 8
+  },
+  {
+    "slug": "medicinal-abortifacient",
+    "type": "M",
+    "name": "Abortif",
+    "description": "provoque un avortement",
+    "occurences": 55
+  },
+  {
+    "slug": "medicinal-acrid",
+    "type": "M",
+    "name": "Âcre",
+    "description": "provoque chaleur et irritation lorsqu’appliqué sur la peau",
+    "occurences": 12
+  },
+  {
+    "slug": "medicinal-adaptogen",
+    "type": "M",
+    "name": "Adaptogène",
+    "description": "aide l’organisme à faire face aux situations de stress normales, prévenant ainsi de nombreuses maladies dégénératives chroniques",
+    "occurences": 19
+  },
+  {
+    "slug": "medicinal-alterative",
+    "type": "M",
+    "name": "Altérant",
+    "description": "provoque un changement bénéfique progressif de l’organisme, généralement par une meilleure nutrition et élimination, sans action spécifique marquée",
+    "occurences": 130
+  },
+  {
+    "slug": "medicinal-anaesthetic",
+    "type": "M",
+    "name": "Anesthésique",
+    "description": "engourdit la sensation dans une zone locale ou générale du corps",
+    "occurences": 25
+  },
+  {
+    "slug": "medicinal-analgesic",
+    "type": "M",
+    "name": "Analgésique",
+    "description": "Soulage la douleur",
+    "occurences": 244
+  },
+  {
+    "slug": "medicinal-anaphrodisiac",
+    "type": "M",
+    "name": "Anaphrodisiaque",
+    "description": "Réduit le désir sexuel",
+    "occurences": 8
+  },
+  {
+    "slug": "medicinal-anodyne",
+    "type": "M",
+    "name": "Analgésique",
+    "description": "soulage la douleur, plus doux qu’un analgésique",
+    "occurences": 287
+  },
+  {
+    "slug": "medicinal-antacid",
+    "type": "M",
+    "name": "Antiacide",
+    "description": "neutralise l’excès d’acidité dans l’estomac",
+    "occurences": 1
+  },
+  {
+    "slug": "medicinal-anthelmintic",
+    "type": "M",
+    "name": "Anthelmintique",
+    "description": "expulse les parasites intestinaux",
+    "occurences": 207
+  },
+  {
+    "slug": "medicinal-antiaphonic",
+    "type": "M",
+    "name": "Antiaphonique",
+    "description": "rétablit la voix",
+    "occurences": 8
+  },
+  {
+    "slug": "medicinal-antiarthritic",
+    "type": "M",
+    "name": "Antiarthritique",
+    "description": "Soigne l'arthrite",
+    "occurences": 14
+  },
+  {
+    "slug": "medicinal-antiasthmatic",
+    "type": "M",
+    "name": "Antiasthmatique",
+    "description": "Soigne l'asthme",
+    "occurences": 87
+  },
+  {
+    "slug": "medicinal-antibacterial",
+    "type": "M",
+    "name": "Antibactérien",
+    "description": "Tue les bactéries",
+    "occurences": 246
+  },
+  {
+    "slug": "medicinal-antibilious",
+    "type": "M",
+    "name": "Antibilieux",
+    "description": "corrige les sécrétions biliaires",
+    "occurences": 7
+  },
+  {
+    "slug": "medicinal-antibiotic",
+    "type": "M",
+    "name": "Antibiotique",
+    "description": "Un agent qui inhibe ou détruit un organisme vivant. Cela fait en général référence à une bactérie ou un autre micro-organisme et est probablement synonyme de antibactérien",
+    "occurences": 20
+  },
+  {
+    "slug": "medicinal-anticholesterolemic",
+    "type": "M",
+    "name": "Anticholestérolémiant",
+    "description": "prévient l’accumulation de cholestérol",
+    "occurences": 45
+  },
+  {
+    "slug": "medicinal-anticoagulant",
+    "type": "M",
+    "name": "Anticoagulant",
+    "description": "élimine les caillots sanguins",
+    "occurences": 22
+  },
+  {
+    "slug": "medicinal-antidandruff",
+    "type": "M",
+    "name": "Antipelliculaire",
+    "description": "Soigne les pellicules",
+    "occurences": 30
+  },
+  {
+    "slug": "medicinal-antidermatosic",
+    "type": "M",
+    "name": "Antidermatosique",
+    "description": "prévient ou soigne les affections cutanées",
+    "occurences": 1
+  },
+  {
+    "slug": "medicinal-antidote",
+    "type": "M",
+    "name": "Antidote",
+    "description": "neutralise les intoxications",
+    "occurences": 134
+  },
+  {
+    "slug": "medicinal-antiecchymotic",
+    "type": "M",
+    "name": "Antiéchymotique",
+    "description": "prévient ou traite les ecchymoses",
+    "occurences": 8
+  },
+  {
+    "slug": "medicinal-antiemetic",
+    "type": "M",
+    "name": "Antiémétique",
+    "description": "prévient les vomissements",
+    "occurences": 40
+  },
+  {
+    "slug": "medicinal-antifungal",
+    "type": "M",
+    "name": "Antifongique",
+    "description": "inhibe ou détruit les champignons, utilisé contre divers problèmes fongiques comme le candida",
+    "occurences": 56
+  },
+  {
+    "slug": "medicinal-antihaemorrhoidal",
+    "type": "M",
+    "name": "Antihémorroïdal",
+    "description": "traite les hémorroïdes",
+    "occurences": 19
+  },
+  {
+    "slug": "medicinal-antihalitosis",
+    "type": "M",
+    "name": "Antihalitose",
+    "description": "traite la mauvaise haleine",
+    "occurences": 13
+  },
+  {
+    "slug": "medicinal-antihydrotic",
+    "type": "M",
+    "name": "Antihidrotique",
+    "description": "réduit la transpiration",
+    "occurences": 6
+  },
+  {
+    "slug": "medicinal-antiinflammatory",
+    "type": "M",
+    "name": "Anti-inflammatoire",
+    "description": "réduit l’inflammation des articulations, blessures, etc.",
+    "occurences": 199
+  },
+  {
+    "slug": "medicinal-antiperiodic",
+    "type": "M",
+    "name": "Antipériodique",
+    "description": "combat les maladies récurrentes comme le paludisme",
+    "occurences": 78
+  },
+  {
+    "slug": "medicinal-antiphlogistic",
+    "type": "M",
+    "name": "Antiphlogistique",
+    "description": "réduit l’inflammation",
+    "occurences": 133
+  },
+  {
+    "slug": "medicinal-antipruritic",
+    "type": "M",
+    "name": "Antiprurigineux",
+    "description": "traite les démangeaisons cutanées",
+    "occurences": 39
+  },
+  {
+    "slug": "medicinal-antipyretic",
+    "type": "M",
+    "name": "Antipyrétique",
+    "description": "traite les fièvres voir aussi Fébrifuge",
+    "occurences": 58
+  },
+  {
+    "slug": "medicinal-antirheumatic",
+    "type": "M",
+    "name": "Antirhumatismal",
+    "description": "traite les rhumatismes",
+    "occurences": 238
+  },
+  {
+    "slug": "medicinal-antiscorbutic",
+    "type": "M",
+    "name": "Antiscorbutique",
+    "description": "plante riche en vitamine C utilisée contre le scorbut",
+    "occurences": 86
+  },
+  {
+    "slug": "medicinal-antiscrophulatic",
+    "type": "M",
+    "name": "Antiscrofuleux",
+    "description": "combat la scrofule (tuberculose, notamment des ganglions lymphatiques)",
+    "occurences": 16
+  },
+  {
+    "slug": "medicinal-antiseptic",
+    "type": "M",
+    "name": "Antiseptique",
+    "description": "prévient la septicémie, la pourriture ou la putréfaction, détruit ou arrête la croissance des micro-organismes",
+    "occurences": 340
+  },
+  {
+    "slug": "medicinal-antispasmodic",
+    "type": "M",
+    "name": "Antispasmodique",
+    "description": "relâche les spasmes et crampes musculaires, calme les irritations nerveuses",
+    "occurences": 385
+  },
+  {
+    "slug": "medicinal-antitumor",
+    "type": "M",
+    "name": "Antitumeur",
+    "description": "prévient ou est efficace contre les tumeurs, utilisé dans le traitement du cancer probablement synonyme de Cytotoxique",
+    "occurences": 59
+  },
+  {
+    "slug": "medicinal-antitussive",
+    "type": "M",
+    "name": "Antitussif",
+    "description": "prévient ou soulage la toux",
+    "occurences": 142
+  },
+  {
+    "slug": "medicinal-antivinous",
+    "type": "M",
+    "name": "Antialcoolique",
+    "description": "traite la dépendance à l’alcool",
+    "occurences": 11
+  },
+  {
+    "slug": "medicinal-antiviral",
+    "type": "M",
+    "name": "Antiviral",
+    "description": "Soigne les maladies virales",
+    "occurences": 25
+  },
+  {
+    "slug": "medicinal-aperient",
+    "type": "M",
+    "name": "Apérient",
+    "description": "laxatif doux",
+    "occurences": 75
+  },
+  {
+    "slug": "medicinal-aphrodisiac",
+    "type": "M",
+    "name": "Aphrodisiaque",
+    "description": "Augmente l'appétit sexuel",
+    "occurences": 87
+  },
+  {
+    "slug": "medicinal-appetizer",
+    "type": "M",
+    "name": "Apéritive",
+    "description": "Développe l'appétit",
+    "occurences": 68
+  },
+  {
+    "slug": "medicinal-aromatherapy",
+    "type": "M",
+    "name": "Aromathérapie",
+    "description": "Plantes dont les huiles essentielles sont utilisées en aromathérapie",
+    "occurences": 37
+  },
+  {
+    "slug": "medicinal-aromatic",
+    "type": "M",
+    "name": "Aromatique",
+    "description": "possède une odeur agréable et des propriétés stimulantes",
+    "occurences": 85
+  },
+  {
+    "slug": "medicinal-astringent",
+    "type": "M",
+    "name": "Astringente",
+    "description": "provoque une contraction des tissus vivants, réduisant les sécrétions et écoulements de sang, mucus, diarrhée, etc.",
+    "occurences": 849
+  },
+  {
+    "slug": "medicinal-bach",
+    "type": "M",
+    "name": "Bach",
+    "description": "Plantes utilisées comme fleurs de Bach",
+    "occurences": 38
+  },
+  {
+    "slug": "medicinal-balsamic",
+    "type": "M",
+    "name": "Balsamique",
+    "description": "agent cicatrisant et apaisant",
+    "occurences": 13
+  },
+  {
+    "slug": "medicinal-birthing-aid",
+    "type": "M",
+    "name": "Aide à l'accouchement",
+    "description": "utilisée pour faciliter l’accouchement, mais pas seulement pour provoquer des contractions utérines",
+    "occurences": 61
+  },
+  {
+    "slug": "medicinal-bitter",
+    "type": "M",
+    "name": "Amer",
+    "description": "Augmente l'appétit et stimule la digestion en agissant sur les membranes muqueuses de la bouche. Augmente également la circulation de bile, stimule la régénération du revêtement de la paroi intestine et régule la sécrétion d'insuline et de glucogène",
+    "occurences": 82
+  },
+  {
+    "slug": "medicinal-blood-purifier",
+    "type": "M",
+    "name": "Purificateur sanguin",
+    "description": "Purifie le sang",
+    "occurences": 45
+  },
+  {
+    "slug": "medicinal-blood-tonic",
+    "type": "M",
+    "name": "Tonique sanguin",
+    "description": "est-ce différent d’un dépuratif sanguin",
+    "occurences": 40
+  },
+  {
+    "slug": "medicinal-cancer",
+    "type": "M",
+    "name": "Cancer",
+    "description": "Utilisé en traitement du cancer",
+    "occurences": 316
+  },
+  {
+    "slug": "medicinal-cardiac",
+    "type": "M",
+    "name": "Cardiaque",
+    "description": "Utilisé en traitement de problèmes cardiaques",
+    "occurences": 109
+  },
+  {
+    "slug": "medicinal-cardiotonic",
+    "type": "M",
+    "name": "Cardiotonique",
+    "description": "Tonique pour le coeur",
+    "occurences": 142
+  },
+  {
+    "slug": "medicinal-carminative",
+    "type": "M",
+    "name": "Carminative",
+    "description": "Réduit les flatulence et expulses les gaz des intestins",
+    "occurences": 339
+  },
+  {
+    "slug": "medicinal-cathartic",
+    "type": "M",
+    "name": "Cathartique",
+    "description": "Un laxatif fort bien que moins violent qu'un purgatif",
+    "occurences": 90
+  },
+  {
+    "slug": "medicinal-cholagogue",
+    "type": "M",
+    "name": "Cholagogue",
+    "description": "augmente le flux biliaire et son évacuation par l’organisme",
+    "occurences": 141
+  },
+  {
+    "slug": "medicinal-contraceptive",
+    "type": "M",
+    "name": "Contraceptive",
+    "description": "empêche la fécondation chez la femme",
+    "occurences": 70
+  },
+  {
+    "slug": "medicinal-cytostatic",
+    "type": "M",
+    "name": "Cytostatique",
+    "description": "ralentit ou contrôle la croissance des tumeurs",
+    "occurences": 12
+  },
+  {
+    "slug": "medicinal-cytotoxic",
+    "type": "M",
+    "name": "Cytotoxique",
+    "description": "détruit les cellules de l’organisme utilisé dans le traitement de maladies comme le cancer, ciblant les cellules cancéreuses",
+    "occurences": 12
+  },
+  {
+    "slug": "medicinal-decongestant",
+    "type": "M",
+    "name": "Décongestionnant",
+    "description": "élimine le flegme et le mucus, notamment du système respiratoire",
+    "occurences": 11
+  },
+  {
+    "slug": "medicinal-demulcent",
+    "type": "M",
+    "name": "Émollient muqueux",
+    "description": "apaise, lubrifie et adoucit les tissus irrités, notamment les muqueuses",
+    "occurences": 178
+  },
+  {
+    "slug": "medicinal-deobstruent",
+    "type": "M",
+    "name": "Déobstruant",
+    "description": "élimine les obstructions des canaux naturels du corps",
+    "occurences": 48
+  },
+  {
+    "slug": "medicinal-deodorant",
+    "type": "M",
+    "name": "Déodorant",
+    "description": "masque les odeurs",
+    "occurences": 24
+  },
+  {
+    "slug": "medicinal-depurative",
+    "type": "M",
+    "name": "Dépurative",
+    "description": "Elimine les toxines et purifie le système, notamment le sang",
+    "occurences": 195
+  },
+  {
+    "slug": "medicinal-detergent",
+    "type": "M",
+    "name": "Détergent",
+    "description": "agent nettoyant utilisé sur les plaies, etc. élimine les tissus morts et malades",
+    "occurences": 24
+  },
+  {
+    "slug": "medicinal-diaphoretic",
+    "type": "M",
+    "name": "Sudorifique",
+    "description": "induit la transpiration",
+    "occurences": 427
+  },
+  {
+    "slug": "medicinal-digestive",
+    "type": "M",
+    "name": "Digestive",
+    "description": "facilite la digestion",
+    "occurences": 132
+  },
+  {
+    "slug": "medicinal-disinfectant",
+    "type": "M",
+    "name": "Désinfectant",
+    "description": "Utilisé pour nettoyer les plaies",
+    "occurences": 44
+  },
+  {
+    "slug": "medicinal-diuretic",
+    "type": "M",
+    "name": "Diurétique",
+    "description": "Agit sur les reins, favorisant la circulation de l'urine",
+    "occurences": 1006
+  },
+  {
+    "slug": "medicinal-emetic",
+    "type": "M",
+    "name": "Emétique",
+    "description": "provoque des vomissements",
+    "occurences": 225
+  },
+  {
+    "slug": "medicinal-emmenagogue",
+    "type": "M",
+    "name": "Éménagogue",
+    "description": "favorise ou augmente le flux menstruel peut provoquer un avortement en début de grossesse",
+    "occurences": 276
+  },
+  {
+    "slug": "medicinal-emollient",
+    "type": "M",
+    "name": "Émollient",
+    "description": "adoucit la peau, provoquant chaleur et humidité",
+    "occurences": 118
+  },
+  {
+    "slug": "medicinal-enuresis",
+    "type": "M",
+    "name": "Énurésie",
+    "description": "traite l'énurésie nocturne",
+    "occurences": 7
+  },
+  {
+    "slug": "medicinal-errhine",
+    "type": "M",
+    "name": "Érhrine",
+    "description": "provoque des éternuements",
+    "occurences": 4
+  },
+  {
+    "slug": "medicinal-expectorant",
+    "type": "M",
+    "name": "Expectorant",
+    "description": "élimine les mucosités des poumons en provoquant la toux",
+    "occurences": 447
+  },
+  {
+    "slug": "medicinal-febrifuge",
+    "type": "M",
+    "name": "Fébrifuge",
+    "description": "Réduit la fièvre",
+    "occurences": 641
+  },
+  {
+    "slug": "medicinal-foot-care",
+    "type": "M",
+    "name": "Soin des pieds",
+    "description": "utilisées de diverses manières pour traiter les problèmes des pieds",
+    "occurences": 13
+  },
+  {
+    "slug": "medicinal-galactofuge",
+    "type": "M",
+    "name": "Galactofouge",
+    "description": "arrête ou réduit la lactation chez une mère qui allaite",
+    "occurences": 14
+  },
+  {
+    "slug": "medicinal-galactogogue",
+    "type": "M",
+    "name": "Galactagogue",
+    "description": "stimule la lactation chez une mère qui allaite",
+    "occurences": 117
+  },
+  {
+    "slug": "medicinal-haemolytic",
+    "type": "M",
+    "name": "Hémolytique",
+    "description": "détruit les globules rouges pour séparer l'hémoglobine",
+    "occurences": 11
+  },
+  {
+    "slug": "medicinal-haemostatic",
+    "type": "M",
+    "name": "Hémostatique",
+    "description": "contrôle les hémorragies internes",
+    "occurences": 131
+  },
+  {
+    "slug": "medicinal-hallucinogenic",
+    "type": "M",
+    "name": "Hallucinogène",
+    "description": "provoque des hallucinations",
+    "occurences": 27
+  },
+  {
+    "slug": "medicinal-hepatic",
+    "type": "M",
+    "name": "Hépatique",
+    "description": "agit sur le foie (positivement ou négativement)",
+    "occurences": 73
+  },
+  {
+    "slug": "medicinal-homeopathy",
+    "type": "M",
+    "name": "Homéopathique",
+    "description": "Utilisée dans les traitements homéopathique",
+    "occurences": 132
+  },
+  {
+    "slug": "medicinal-hydrogogue",
+    "type": "M",
+    "name": "Hydrogogue",
+    "description": "purgatif provoquant un écoulement abondant et aqueux",
+    "occurences": 8
+  },
+  {
+    "slug": "medicinal-hypnotic",
+    "type": "M",
+    "name": "Hypnotique",
+    "description": "Provoque le sommeil",
+    "occurences": 68
+  },
+  {
+    "slug": "medicinal-hypoglycaemic",
+    "type": "M",
+    "name": "Hypoglycémiant",
+    "description": "réduit le taux de sucre dans le sang",
+    "occurences": 73
+  },
+  {
+    "slug": "medicinal-hypotensive",
+    "type": "M",
+    "name": "Hypotenseur",
+    "description": "réduit la pression artérielle, utilisée dans le traitement de l'hypertension",
+    "occurences": 156
+  },
+  {
+    "slug": "medicinal-infertility",
+    "type": "M",
+    "name": "Stérilité",
+    "description": "utilisée pour traiter les problèmes de fertilité humaine",
+    "occurences": 21
+  },
+  {
+    "slug": "medicinal-irritant",
+    "type": "M",
+    "name": "Irritant",
+    "description": "provoque une irritation ou une sensibilité anormale des tissus vivants",
+    "occurences": 25
+  },
+  {
+    "slug": "medicinal-kidney",
+    "type": "M",
+    "name": "Reins",
+    "description": "Utilisé pour le traitement des maladies des reins",
+    "occurences": 69
+  },
+  {
+    "slug": "medicinal-laxative",
+    "type": "M",
+    "name": "Laxative",
+    "description": "stimule le transit intestinal de manière douce",
+    "occurences": 304
+  },
+  {
+    "slug": "medicinal-lenitive",
+    "type": "M",
+    "name": "Lénitif",
+    "description": "apaisant, palliatif",
+    "occurences": 16
+  },
+  {
+    "slug": "medicinal-lithontripic",
+    "type": "M",
+    "name": "Lithontriptique",
+    "description": "dissout les calculs rénaux, vésicaux, etc.",
+    "occurences": 51
+  },
+  {
+    "slug": "medicinal-miscellany",
+    "type": "M",
+    "name": "Divers",
+    "description": "actions médicinales variées nécessitant plus de précisions",
+    "occurences": 191
+  },
+  {
+    "slug": "medicinal-mouthwash",
+    "type": "M",
+    "name": "Bain de bouche",
+    "description": "traite les problèmes comme les aphtes",
+    "occurences": 10
+  },
+  {
+    "slug": "medicinal-mydriatic",
+    "type": "M",
+    "name": "Mydriatique",
+    "description": "dilate les pupilles",
+    "occurences": 9
+  },
+  {
+    "slug": "medicinal-narcotic",
+    "type": "M",
+    "name": "Narcotique",
+    "description": "Soulage la douleur, provoque des somnolences et donne une sensation de bien-être",
+    "occurences": 82
+  },
+  {
+    "slug": "medicinal-nervine",
+    "type": "M",
+    "name": "Nervine",
+    "description": "stimule et calme les nerfs",
+    "occurences": 99
+  },
+  {
+    "slug": "medicinal-nutritive",
+    "type": "M",
+    "name": "Nutritif",
+    "description": "aliment pour convalescents aidant à retrouver des forces",
+    "occurences": 40
+  },
+  {
+    "slug": "medicinal-odontalgic",
+    "type": "M",
+    "name": "Odontalgique",
+    "description": "soulage les maux de dents (solution temporaire) et autres problèmes dentaires et gingivaux",
+    "occurences": 127
+  },
+  {
+    "slug": "medicinal-ophthalmic",
+    "type": "M",
+    "name": "Ophtalmique",
+    "description": "traite les affections oculaires",
+    "occurences": 260
+  },
+  {
+    "slug": "medicinal-oxytoxic",
+    "type": "M",
+    "name": "Oxytocique",
+    "description": "accélère l'accouchement et stimule les contractions utérines voir aussi aides à l'accouchement",
+    "occurences": 40
+  },
+  {
+    "slug": "medicinal-parasiticide",
+    "type": "M",
+    "name": "Parasiticide",
+    "description": "traite les parasites externes comme la teigne",
+    "occurences": 63
+  },
+  {
+    "slug": "medicinal-pectoral",
+    "type": "M",
+    "name": "Pectoral",
+    "description": "soulage les maladies respiratoires, remède pour les affections thoraciques",
+    "occurences": 178
+  },
+  {
+    "slug": "medicinal-plaster",
+    "type": "M",
+    "name": "Plâtre",
+    "description": "utilisée dans le traitement des fractures osseuses",
+    "occurences": 6
+  },
+  {
+    "slug": "medicinal-poultice",
+    "type": "M",
+    "name": "Cataplasme",
+    "description": "masse humide généralement chaude ou chaude de matière végétale appliquée sur la peau pour traiter les brûlures, etc.",
+    "occurences": 430
+  },
+  {
+    "slug": "medicinal-purgative",
+    "type": "M",
+    "name": "Purgative",
+    "description": "laxatif drastique provoquant une évacuation intestinale abondante et aqueuse, généralement accompagnée de douleurs",
+    "occurences": 167
+  },
+  {
+    "slug": "medicinal-refrigerant",
+    "type": "M",
+    "name": "Réfrigérant",
+    "description": "Refroidi le corps",
+    "occurences": 60
+  },
+  {
+    "slug": "medicinal-resolvent",
+    "type": "M",
+    "name": "Résolvant",
+    "description": "dissout les tumeurs",
+    "occurences": 44
+  },
+  {
+    "slug": "medicinal-restorative",
+    "type": "M",
+    "name": "Restauratif",
+    "description": "rétablit la conscience ou l'activité physiologique normale",
+    "occurences": 16
+  },
+  {
+    "slug": "medicinal-rubefacient",
+    "type": "M",
+    "name": "Rubéfiant",
+    "description": "irritant externe et stimulant, provoque une inflammation et une rougeur de la peau",
+    "occurences": 85
+  },
+  {
+    "slug": "medicinal-salve",
+    "type": "M",
+    "name": "Onguent",
+    "description": "apaise et guérit les lésions cutanées",
+    "occurences": 143
+  },
+  {
+    "slug": "medicinal-sedative",
+    "type": "M",
+    "name": "Sédative",
+    "description": "calme doucement en réduisant la nervosité, la détresse et l'irritation",
+    "occurences": 301
+  },
+  {
+    "slug": "medicinal-sialagogue",
+    "type": "M",
+    "name": "Sialagogue",
+    "description": "stimule la sécrétion de salive",
+    "occurences": 42
+  },
+  {
+    "slug": "medicinal-skin",
+    "type": "M",
+    "name": "Peau",
+    "description": "utilisées dans divers traitements des affections cutanées",
+    "occurences": 261
+  },
+  {
+    "slug": "medicinal-sternutatory",
+    "type": "M",
+    "name": "Sternuatoire",
+    "description": "provoque des éternuements et des écoulements nasaux",
+    "occurences": 20
+  },
+  {
+    "slug": "medicinal-stimulant",
+    "type": "M",
+    "name": "Stimulant",
+    "description": "excite ou accélère l'activité des processus physiologiques, plus rapidement qu'un tonique mais sans le faux sentiment de bien-être d'un narcotique",
+    "occurences": 313
+  },
+  {
+    "slug": "medicinal-stings",
+    "type": "M",
+    "name": "Piqûres",
+    "description": "Utilisée en traitement contre les piqûres et morsures d'insectes",
+    "occurences": 61
+  },
+  {
+    "slug": "medicinal-stomachic",
+    "type": "M",
+    "name": "Stomachique",
+    "description": "améliore et favorise l'action de l'estomac",
+    "occurences": 490
+  },
+  {
+    "slug": "medicinal-styptic",
+    "type": "M",
+    "name": "Styptique",
+    "description": "astringent qui arrête les saignements en contractant les vaisseaux sanguins",
+    "occurences": 87
+  },
+  {
+    "slug": "medicinal-tb",
+    "type": "M",
+    "name": "Tuberculose",
+    "description": "Utilisée dans les traitements contre la tuberculose",
+    "occurences": 53
+  },
+  {
+    "slug": "medicinal-tonic",
+    "type": "M",
+    "name": "Tonique",
+    "description": "améliore la santé générale agit plus lentement qu'un stimulant et apporte une amélioration durable",
+    "occurences": 699
+  },
+  {
+    "slug": "medicinal-uterine-tonic",
+    "type": "M",
+    "name": "Tonique utérin",
+    "description": "tonique pour l'utérus voir aussi oxytocique",
+    "occurences": 14
+  },
+  {
+    "slug": "medicinal-vasoconstrictor",
+    "type": "M",
+    "name": "Vasoconstricteur",
+    "description": "rétrécit les vaisseaux sanguins augmentant ainsi la pression artérielle",
+    "occurences": 24
+  },
+  {
+    "slug": "medicinal-vasodilator",
+    "type": "M",
+    "name": "Vasodilatateur",
+    "description": "dilate les vaisseaux sanguins réduisant ainsi la pression artérielle",
+    "occurences": 79
+  },
+  {
+    "slug": "medicinal-vd",
+    "type": "M",
+    "name": "Maladies vénériennes",
+    "description": "utilisée dans le traitement des maladies vénériennes",
+    "occurences": 93
+  },
+  {
+    "slug": "medicinal-vermifuge",
+    "type": "M",
+    "name": "Vermifuge",
+    "description": "expulse et tue les parasites internes",
+    "occurences": 156
+  },
+  {
+    "slug": "medicinal-vesicant",
+    "type": "M",
+    "name": "Vésicant",
+    "description": "agent vésicant provoquant des cloques",
+    "occurences": 9
+  },
+  {
+    "slug": "medicinal-vulnerary",
+    "type": "M",
+    "name": "Vulnéraire",
+    "description": "favorise la cicatrisation des plaies",
+    "occurences": 199
+  },
+  {
+    "slug": "medicinal-warts",
+    "type": "M",
+    "name": "Verrues",
+    "description": "utilisée dans le traitement des verrues, cors, etc.",
+    "occurences": 53
+  },
+  {
+    "slug": "medicinal-womens-complaints",
+    "type": "M",
+    "name": "Affections féminines",
+    "description": "titre très vague traitant d'une variété de problèmes propres au sexe féminin",
+    "occurences": 89
+  },
+  {
+    "slug": "microscope",
+    "type": "O",
+    "name": "Microscopie",
+    "description": "",
+    "occurences": 6
+  },
+  {
+    "slug": "miscellany",
+    "type": "O",
+    "name": "Divers",
+    "description": "ensemble d'éléments difficiles à classer",
+    "occurences": 63
+  },
+  {
+    "slug": "mordant",
+    "type": "O",
+    "name": "Mordant",
+    "description": "utilisé pour rendre un colorant plus résistant il influence aussi la couleur du colorant",
+    "occurences": 49
+  },
+  {
+    "slug": "mulch",
+    "type": "O",
+    "name": "Paillage",
+    "description": "utilisé pour couvrir le sol afin de conserver les nutriments",
+    "occurences": 42
+  },
+  {
+    "slug": "musical",
+    "type": "O",
+    "name": "Musique",
+    "description": "mention spécifique de plantes utilisées comme instruments de musique ne comprend pas les divers bois pouvant servir à fabriquer des instruments",
+    "occurences": 25
+  },
+  {
+    "slug": "nails",
+    "type": "O",
+    "name": "Clous",
+    "description": "Certains bois sont suffisamment durs pour servir de clous dans certaines circonstances",
+    "occurences": 3
+  },
+  {
+    "slug": "needles",
+    "type": "O",
+    "name": "Aiguilles",
+    "description": "utilisées pour coudre, repriser, etc.",
+    "occurences": 12
+  },
+  {
+    "slug": "oil",
+    "type": "O",
+    "name": "Huile",
+    "description": "les huiles végétales ont de nombreux usages comme lubrifiants éclairage fabrication de savon et de peinture imperméabilisation, etc. ne comprend pas les huiles comestibles sauf si mentionnées pour d'autres usages",
+    "occurences": 274
+  },
+  {
+    "slug": "packing",
+    "type": "O",
+    "name": "Remplissage",
+    "description": "utilisée comme matériau de calage dans les boîtes pour protéger le contenu",
+    "occurences": 11
+  },
+  {
+    "slug": "paint",
+    "type": "O",
+    "name": "Peinture",
+    "description": "utilisées directement comme peinture",
+    "occurences": 10
+  },
+  {
+    "slug": "paper",
+    "type": "O",
+    "name": "Papier",
+    "description": "mentionnées spécifiquement pour la fabrication du papier",
+    "occurences": 143
+  },
+  {
+    "slug": "parasiticide",
+    "type": "O",
+    "name": "Parasiticide",
+    "description": "tuent les parasites externes comme les poux",
+    "occurences": 60
+  },
+  {
+    "slug": "pectin",
+    "type": "O",
+    "name": "Pectine",
+    "description": "substance utilisée pour épaissir les confitures, etc., et comme milieu de culture en laboratoire",
+    "occurences": 6
+  },
+  {
+    "slug": "pencil",
+    "type": "O",
+    "name": "Crayon",
+    "description": "quelques plantes mentionnées spécialement pour fabriquer les tubes de crayons",
+    "occurences": 3
+  },
+  {
+    "slug": "pins",
+    "type": "O",
+    "name": "Épingles",
+    "description": "utilisées comme aiguilles et épingles en couture, etc., et pour percer les furoncles, extraire des échardes, etc.",
+    "occurences": 4
+  },
+  {
+    "slug": "pioneer",
+    "type": "O",
+    "name": "Pionnier",
+    "description": "arbres et arbustes utilisés pour reboiser les terres",
+    "occurences": 45
+  },
+  {
+    "slug": "pipes",
+    "type": "O",
+    "name": "Pipes",
+    "description": "pour transporter l’eau, etc.",
+    "occurences": 5
+  },
+  {
+    "slug": "pitch",
+    "type": "O",
+    "name": "Poix",
+    "description": "utilisée pour l’imperméabilisation, dans les peintures, etc.",
+    "occurences": 12
+  },
+  {
+    "slug": "plant-breeding",
+    "type": "O",
+    "name": "Amélioration végétale",
+    "description": "utilisées pour produire de nouvelles espèces ou variétés améliorées de plantes",
+    "occurences": 2
+  },
+  {
+    "slug": "plant-support",
+    "type": "O",
+    "name": "Tuteur",
+    "description": "généralement des bambous, utilisés comme cannes pour soutenir les plantes au jardin",
+    "occurences": 29
+  },
+  {
+    "slug": "plaster",
+    "type": "O",
+    "name": "Enduit",
+    "description": "utilisées pour recouvrir les murs",
+    "occurences": 1
+  },
+  {
+    "slug": "polish",
+    "type": "O",
+    "name": "Cire / polissage",
+    "description": "utilisées pour donner de la brillance aux métaux, au bois, etc.",
+    "occurences": 19
+  },
+  {
+    "slug": "pollution",
+    "type": "O",
+    "name": "Lutte contre la pollution",
+    "description": "utilisées pour combattre la pollution",
+    "occurences": 18
+  },
+  {
+    "slug": "porcelain",
+    "type": "O",
+    "name": "Porcelaine",
+    "description": "",
+    "occurences": 2
+  },
+  {
+    "slug": "pot-pourri",
+    "type": "O",
+    "name": "Pot-pourri",
+    "description": "plantes aromatiques utilisées pour parfumer agréablement un espace",
+    "occurences": 46
+  },
+  {
+    "slug": "potash",
+    "type": "O",
+    "name": "Potasse",
+    "description": "utilisée pour fabriquer du verre, du savon et comme engrais",
+    "occurences": 12
+  },
+  {
+    "slug": "preservative",
+    "type": "O",
+    "name": "Conservateur",
+    "description": "pour les aliments ou pour traiter le bois, les cordes, etc.",
+    "occurences": 44
+  },
+  {
+    "slug": "raffia",
+    "type": "O",
+    "name": "Raffia",
+    "description": "substitut de ce matériau",
+    "occurences": 1
+  },
+  {
+    "slug": "repellent",
+    "type": "O",
+    "name": "Répulsif",
+    "description": "plantes censées éloigner sans nécessairement tuer divers mammifères, oiseaux, insectes, etc.",
+    "occurences": 421
+  },
+  {
+    "slug": "resin",
+    "type": "O",
+    "name": "Résine",
+    "description": "utilisée en parfumerie, médecine, peintures, fabrication de savon, etc., y compris l’essence de térébenthine extraite de nombreuses résines et utilisée comme conservateur, imperméabilisant, etc.",
+    "occurences": 75
+  },
+  {
+    "slug": "roofing",
+    "type": "O",
+    "name": "Couverture de toit",
+    "description": "utilisées pour imperméabiliser les toits des bâtiments",
+    "occurences": 10
+  },
+  {
+    "slug": "rooting-hormone",
+    "type": "O",
+    "name": "Hormone de bouturage",
+    "description": "substances favorisant la production de racines sur les boutures",
+    "occurences": 19
+  },
+  {
+    "slug": "rootstock",
+    "type": "O",
+    "name": "Porte-greffe",
+    "description": "utilisées comme porte-greffe pour greffer des scions",
+    "occurences": 74
+  },
+  {
+    "slug": "rust",
+    "type": "O",
+    "name": "Rouille",
+    "description": "utilisées pour prévenir ou traiter la rouille",
+    "occurences": 9
+  },
+  {
+    "slug": "sandpaper",
+    "type": "O",
+    "name": "Papier de verre",
+    "description": "utilisées pour lisser les surfaces en bois par abrasion",
+    "occurences": 5
+  },
+  {
+    "slug": "scourer",
+    "type": "O",
+    "name": "Décapant",
+    "description": "utilisées pour nettoyer les pots, casseroles, assiettes, etc.",
+    "occurences": 7
+  },
+  {
+    "slug": "shelterbelt",
+    "type": "O",
+    "name": "Coupe-vent",
+    "description": "plantes résistantes au vent cultivées pour offrir une protection dans le jardin, etc.",
+    "occurences": 106
+  },
+  {
+    "slug": "size",
+    "type": "O",
+    "name": "Apprêt",
+    "description": "utilisées sur des matériaux, papier, etc. pour créer une surface acceptant l’encre, les teintures, etc.",
+    "occurences": 14
+  },
+  {
+    "slug": "soap",
+    "type": "O",
+    "name": "Savon",
+    "description": "utilisées directement comme substitut de savon",
+    "occurences": 112
+  },
+  {
+    "slug": "soap-making",
+    "type": "O",
+    "name": "Fabrication de savon",
+    "description": "utilisées comme ingrédient dans la fabrication de savons, à l’exclusion des huiles essentielles, colorants et huiles également utilisés",
+    "occurences": 11
+  },
+  {
+    "slug": "soil-conditioner",
+    "type": "O",
+    "name": "Amendement du sol",
+    "description": "cultivées pour améliorer la structure du sol",
+    "occurences": 6
+  },
+  {
+    "slug": "soil-reclamation",
+    "type": "O",
+    "name": "Réhabilitation des sols",
+    "description": "cultivées dans des conditions difficiles comme les terrils miniers pour restaurer la fertilité",
+    "occurences": 31
+  },
+  {
+    "slug": "soil-stabilization",
+    "type": "O",
+    "name": "Stabilisation des sols",
+    "description": "cultivées dans des endroits comme les dunes de sable pour prévenir l’érosion par le vent, l’eau ou d’autres agents",
+    "occurences": 218
+  },
+  {
+    "slug": "starch",
+    "type": "O",
+    "name": "Amidon",
+    "description": "utilisé comme raidisseur pour les tissus",
+    "occurences": 29
+  },
+  {
+    "slug": "straw",
+    "type": "O",
+    "name": "Paille",
+    "description": "pour boire avec",
+    "occurences": 9
+  },
+  {
+    "slug": "strewing",
+    "type": "O",
+    "name": "Paillis parfumé",
+    "description": "plantes généralement aromatiques répandues sur le sol pour parfumer et repousser les insectes",
+    "occurences": 49
+  },
+  {
+    "slug": "string",
+    "type": "O",
+    "name": "Ficelle",
+    "description": "utilisées telles quelles comme ficelle temporaire ou facilement transformées en ficelle",
+    "occurences": 44
+  },
+  {
+    "slug": "stuffing",
+    "type": "O",
+    "name": "Remplissage",
+    "description": "utilisées pour fabriquer des jouets rembourrés, matelas, oreillers, etc.",
+    "occurences": 49
+  },
+  {
+    "slug": "tannin",
+    "type": "O",
+    "name": "Tannin",
+    "description": "substance astringente obtenue des plantes, utilisée en médecine, comme teinture et mordant, stabilisant dans les pesticides, etc.",
+    "occurences": 258
+  },
+  {
+    "slug": "teeth",
+    "type": "O",
+    "name": "Dents",
+    "description": "utilisées pour nettoyer et soigner les dents",
+    "occurences": 29
+  },
+  {
+    "slug": "thatching",
+    "type": "O",
+    "name": "Chaumage",
+    "description": "utilisées pour fabriquer des toits de chaume",
+    "occurences": 81
+  },
+  {
+    "slug": "tinder",
+    "type": "O",
+    "name": "Amadou",
+    "description": "utilisées pour allumer le feu",
+    "occurences": 45
+  },
+  {
+    "slug": "varnish",
+    "type": "O",
+    "name": "Vernis",
+    "description": "utilisées comme vernis sans traitement spécial, à l’exclusion des vernis à base d’huiles",
+    "occurences": 10
+  },
+  {
+    "slug": "waterproofing",
+    "type": "O",
+    "name": "Imperméabilisant",
+    "description": "utilisées pour rendre étanche",
+    "occurences": 21
+  },
+  {
+    "slug": "wax",
+    "type": "O",
+    "name": "Cire",
+    "description": "Utilisée pour fabriquer de bougies, etc.",
+    "occurences": 24
+  },
+  {
+    "slug": "waxed-paper",
+    "type": "O",
+    "name": "Papier cire",
+    "description": "substituts de ce matériau",
+    "occurences": 1
+  },
+  {
+    "slug": "weather-forecasting",
+    "type": "O",
+    "name": "Météorologie",
+    "description": "Plantes qui sont supposées aidées à la prédiction de la météorologie",
+    "occurences": 6
+  },
+  {
+    "slug": "weather-protection",
+    "type": "O",
+    "name": "Protection contre les intmpéries",
+    "description": "utilisées pour protéger le corps des intempéries sévères",
+    "occurences": 6
+  },
+  {
+    "slug": "weaving",
+    "type": "O",
+    "name": "Tissage",
+    "description": "éléments comme les feuilles de graminées et de palmiers tissés pour fabriquer des nattes, paniers, etc.",
+    "occurences": 109
+  },
+  {
+    "slug": "wick",
+    "type": "O",
+    "name": "Mèche",
+    "description": "Utilisée comme mèche pour des bougies, lampes, etc.",
+    "occurences": 12
+  },
+  {
+    "slug": "wood",
+    "type": "O",
+    "name": "Bois",
+    "description": "Arbres et arbustes dont le bois est utile",
+    "occurences": 918
+  }
+]

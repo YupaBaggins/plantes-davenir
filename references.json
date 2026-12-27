@@ -1,0 +1,2882 @@
+[
+  {
+    "id": 1,
+    "title": "RHS Dictionary of Plants plus Supplement. 1956",
+    "author": "F. Chittendon.",
+    "publisher": "",
+    "date": "1951",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Répertoire complet des espèces et de leur culture, quelque peu dépassé, il a été remplacé en 1992 par un nouveau dictionnaire (voir [200])."
+  },
+  {
+    "id": 2,
+    "title": "Sturtevant's Edible Plants of the World.",
+    "author": "Hedrick. U. P.",
+    "publisher": "",
+    "date": "1972",
+    "isbn": "",
+    "rating": 3,
+    "comments": "De nombreuses entrées, beaucoup d’informations dans la plupart d’entre elles et des références."
+  },
+  {
+    "id": 3,
+    "title": "Growing Unusual Fruit.",
+    "author": "Simmons. A. E.",
+    "publisher": "",
+    "date": "1972",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Ouvrage très accessible avec des informations sur environ 100 espèces cultivables en Grande-Bretagne (certaines en serre) et des détails sur leur culture et leur utilisation."
+  },
+  {
+    "id": 4,
+    "title": "A Modern Herbal.",
+    "author": "Grieve.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Pas très moderne (années 1930 ?), mais riche en informations, principalement sur les plantes tempérées."
+  },
+  {
+    "id": 5,
+    "title": "Food for Free.",
+    "author": "Mabey. R.",
+    "publisher": "",
+    "date": "1974",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Plantes sauvages comestibles de Grande-Bretagne. Ouvrage assez complet, très peu d’illustrations et plutôt optimiste sur l’intérêt de certaines plantes."
+  },
+  {
+    "id": 6,
+    "title": "Plants with a Purpose.",
+    "author": "Mabey. R.",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Détails sur certaines plantes sauvages utiles de Grande-Bretagne. Peu d’illustrations mais très bon par ailleurs."
+  },
+  {
+    "id": 7,
+    "title": "Encyclopaedia of Medicinal Plants.",
+    "author": "Chiej. R.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Couvre les plantes d’Europe. Fournit également d’autres informations intéressantes sur les plantes. Bonnes photographies."
+  },
+  {
+    "id": 8,
+    "title": "Free for All.",
+    "author": "Ceres.",
+    "publisher": "",
+    "date": "1977",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Plantes sauvages comestibles de Grande-Bretagne. Petit fascicule sans particularité."
+  },
+  {
+    "id": 9,
+    "title": "Edible and Medicinal Plants.",
+    "author": "Launert. E.",
+    "publisher": "",
+    "date": "1981",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Couvre les plantes d’Europe. Un dessin par plante, avec des informations assez détaillées."
+  },
+  {
+    "id": 10,
+    "title": "Poisonous Plants and Animals.",
+    "author": "Altmann. H.",
+    "publisher": "",
+    "date": "1980",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Petit livre raisonnable mais peu détaillé."
+  },
+  {
+    "id": 11,
+    "title": "Trees and Shrubs Hardy in Great Britain. Vol 1 - 4 and Supplement.",
+    "author": "Bean. W.",
+    "publisher": "",
+    "date": "1981",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Un classique riche en informations sur les plantes, mais pauvre en illustrations."
+  },
+  {
+    "id": 12,
+    "title": "Britain's Wild Larder.",
+    "author": "Loewenfeld. C. and Back. P.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Guide pratique de poche."
+  },
+  {
+    "id": 13,
+    "title": "Hamlyn Encyclopaedia of Plants.",
+    "author": "Triska. Dr.",
+    "publisher": "",
+    "date": "1975",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Lecture très intéressante, avec des détails sur les usages des plantes et beaucoup de folklore."
+  },
+  {
+    "id": 14,
+    "title": "Complete Guide to Herbs.",
+    "author": "Holtom. J. and Hylton. W.",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un bon ouvrage d’herboristerie."
+  },
+  {
+    "id": 15,
+    "title": "Edible Ornamental Garden.",
+    "author": "Bryan. J. and Castle. C.",
+    "publisher": "",
+    "date": "1976",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Petit livre proposant des idées intéressantes pour cultiver des plantes comestibles dans un jardin ornemental."
+  },
+  {
+    "id": 16,
+    "title": "New Vegetable Growers Handbook.",
+    "author": "Simons.",
+    "publisher": "",
+    "date": "1977",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Bon guide pour cultiver des légumes en zones tempérées, non entièrement biologique."
+  },
+  {
+    "id": 17,
+    "title": "Flora of the British Isles.",
+    "author": "Clapham, Tootin and Warburg.",
+    "publisher": "",
+    "date": "1962",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Flore très complète, ouvrage de référence standard mais sans illustrations."
+  },
+  {
+    "id": 18,
+    "title": "Companion Plants.",
+    "author": "Philbrick H. and Gregg R. B.",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Détails sur les relations bénéfiques et antagonistes entre plantes voisines."
+  },
+  {
+    "id": 19,
+    "title": "Poisonous Plants.",
+    "author": "Stary. F.",
+    "publisher": "",
+    "date": "1983",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Peu complet mais facile à lire."
+  },
+  {
+    "id": 20,
+    "title": "Companion Planting for Successful Gardening.",
+    "author": "Riotte. L.",
+    "publisher": "",
+    "date": "1978",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Assez bon."
+  },
+  {
+    "id": 21,
+    "title": "The Herb Book.",
+    "author": "Lust. J.",
+    "publisher": "",
+    "date": "1983",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Beaucoup d’informations condensées dans un livre relativement petit."
+  },
+  {
+    "id": 22,
+    "title": "Alternative Foods.",
+    "author": "Sholto-Douglas. J.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Peu complet, semble surtout copier des écrits antérieurs avec peu d’ajouts."
+  },
+  {
+    "id": 23,
+    "title": "Complete Book of Baskets and Basketry.",
+    "author": "Wright. D.",
+    "publisher": "",
+    "date": "1977",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Pas très complet mais très lisible et bien illustré."
+  },
+  {
+    "id": 24,
+    "title": "Making a Wildlife Garden.",
+    "author": "Baines. C.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Assez bon avec de nombreuses idées pour créer des zones sauvages dans le jardin."
+  },
+  {
+    "id": 25,
+    "title": "Bamboos.",
+    "author": "Lawson.",
+    "publisher": "",
+    "date": "1968",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Assez complet, autrefois ouvrage de référence, désormais quelque peu dépassé. Traite des espèces rustiques en Grande-Bretagne, avec des détails de culture et d’usages."
+  },
+  {
+    "id": 26,
+    "title": "Comfrey Report.",
+    "author": "Hills. L.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit fascicule offrant un guide assez complet sur les usages de la consoude."
+  },
+  {
+    "id": 27,
+    "title": "The Vegetable Garden.",
+    "author": "Vilmorin. A.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Réédition d’un classique du XIXe siècle, détaillant des variétés de légumes. Peu informatif cependant."
+  },
+  {
+    "id": 28,
+    "title": "Plants for Shade.",
+    "author": "Knight. F. P.",
+    "publisher": "",
+    "date": "1980",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit mais informatif fascicule listant les plantes cultivables en situation ombragée, avec quelques détails de culture."
+  },
+  {
+    "id": 29,
+    "title": "Hedges and Screens.",
+    "author": "Shepherd. F.W.",
+    "publisher": "",
+    "date": "1974",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit mais informatif fascicule détaillant toutes les plantes utilisées pour les haies dans les jardins de la RHS à Wisley, dans le Surrey."
+  },
+  {
+    "id": 30,
+    "title": "Butterflies and Moths in Britain and Europe.",
+    "author": "Carter D.",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Excellent ouvrage sur les lépidoptères, qui liste également leurs plantes alimentaires favorites."
+  },
+  {
+    "id": 31,
+    "title": "Shade Plants for Garden and Woodland.",
+    "author": "Brown.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 2,
+    "comments": ""
+  },
+  {
+    "id": 32,
+    "title": "Commonsense Compost Making.",
+    "author": "Bruce. M. E.",
+    "publisher": "",
+    "date": "1977",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent petit fascicule expliquant comment fabriquer du compost en utilisant des herbes pour activer le tas. Donne des détails complets sur les herbes utilisées."
+  },
+  {
+    "id": 33,
+    "title": "Rare Vegetables for Garden and Table.",
+    "author": "Organ. J.",
+    "publisher": "",
+    "date": "1960",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Légumes insolites cultivables en extérieur en Grande-Bretagne. Bon guide."
+  },
+  {
+    "id": 34,
+    "title": "The Oxford Book of Food Plants.",
+    "author": "Harrison. S. Wallis. M. Masefield. G.",
+    "publisher": "",
+    "date": "1975",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Bonnes illustrations de certaines plantes alimentaires communes du monde entier. Peu d’informations cependant."
+  },
+  {
+    "id": 35,
+    "title": "Herbal Review. Vol.11. 4.",
+    "author": "The Herb Society",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 2,
+    "comments": ""
+  },
+  {
+    "id": 36,
+    "title": "Herbal Review. Vol.11. 3.",
+    "author": "The Herb Society",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Article très intéressant sur l’ortie dioïque (Urtica dioica), avec beaucoup d’informations sur ses usages. Inclut aussi des détails sur Tanacetum parthenifolium et Melaleuca alternifolium."
+  },
+  {
+    "id": 37,
+    "title": "The Gardener's Assistant.",
+    "author": "Thompson. B.",
+    "publisher": "",
+    "date": "1878",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent guide général mais étendu sur les pratiques horticoles du XIXe siècle. Très bonne section sur les fruits et légumes avec de nombreuses espèces peu connues."
+  },
+  {
+    "id": 38,
+    "title": "Simmons' Manual of Fruit.",
+    "author": "Simmons A. E.",
+    "publisher": "",
+    "date": "1978",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Bon guide sur certains cultivars de fruits tempérés. Couvre une assez large gamme de fruits."
+  },
+  {
+    "id": 39,
+    "title": "Planting Fruit Trees.",
+    "author": "Genders. R.",
+    "publisher": "",
+    "date": "1956",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Ouvrage général sur la culture des fruits en Grande-Bretagne, avec quelques descriptions de cultivars peu connus."
+  },
+  {
+    "id": 40,
+    "title": "Scott's Fruit Catalogue. 1985 edition.",
+    "author": "Scott's Nursery",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Catalogue de pépiniériste décrivant la large gamme d’arbres et d’arbustes cultivés, incluant une bonne sélection de pommiers."
+  },
+  {
+    "id": 41,
+    "title": "Good Fruit Guide.",
+    "author": "Hills. L.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 1,
+    "comments": "Très dépassé aujourd’hui, il recense une bonne gamme d’arbres et d’arbustes fruitiers avec de brèves descriptions et des indications sur leur obtention."
+  },
+  {
+    "id": 42,
+    "title": "Hardy Bulbs.",
+    "author": "Grey. C. H.",
+    "publisher": "",
+    "date": "1938",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Plutôt dépassé, mais immense ouvrage sur les bulbes des zones tempérées et leur culture. Trois gros volumes."
+  },
+  {
+    "id": 43,
+    "title": "Gray's Manual of Botany.",
+    "author": "Fernald. M. L.",
+    "publisher": "",
+    "date": "1950",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Un peu daté mais bonne et concise flore de la partie orientale de l'Amérique du Nord."
+  },
+  {
+    "id": 44,
+    "title": "Flora of New Zealand.",
+    "author": "Allan. H. H.",
+    "publisher": "",
+    "date": "1961",
+    "isbn": "",
+    "rating": 5,
+    "comments": "L'ouvrage de référence, en 3 volumes, bien que seuls les deux premiers intéressent le projet plantes. Très bon sur les habitats."
+  },
+  {
+    "id": 45,
+    "title": "Flowers of Greece and the Balkans.",
+    "author": "Polunin. O.",
+    "publisher": "",
+    "date": "1980",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Une bonne flore de poche qui recense également de nombreuses utilisations des plantes."
+  },
+  {
+    "id": 46,
+    "title": "Dictionary of Economic Plants.",
+    "author": "Uphof. J. C. Th.",
+    "publisher": "",
+    "date": "1959",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent guide très complet, mais ne donne que de brèves descriptions des usages sans détails sur leur mise en œuvre. Pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 47,
+    "title": "Growing Lilies.",
+    "author": "Fox. D.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un livre agréable et très lisible traitant de la culture du genre Lilium."
+  },
+  {
+    "id": 48,
+    "title": "The Checklist of Species, Hybrids and Cultivars of the Genus Fuschia.",
+    "author": "Boullemier. L.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Simple liste de noms avec quelques rares développements."
+  },
+  {
+    "id": 49,
+    "title": "Shrubs for the Milder Counties.",
+    "author": "Arnold-Forster.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Arbres et arbustes qui poussent bien en Cornouailles et dans d'autres régions tempérées douces de Grande-Bretagne. Assez bon, ouvrage de référence standard."
+  },
+  {
+    "id": 50,
+    "title": "Flora Europaea",
+    "author": "?",
+    "publisher": "",
+    "date": "1964",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Immense ouvrage en 6 volumes (index inclus). Flore de référence standard pour l'Europe, très succinct et avec peu d'informations complémentaires. Pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 51,
+    "title": "Flowers of the Himalayas.",
+    "author": "Polunin. O. and Stainton. A.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Guide de poche très lisible (si l'on a une très grande poche !) sur de nombreuses plantes sauvages de l'Himalaya. Donne de nombreux exemples d'utilisations des plantes."
+  },
+  {
+    "id": 52,
+    "title": "Salads all the Year Round.",
+    "author": "Larkcom. J.",
+    "publisher": "",
+    "date": "1980",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Bon guide complet sur les plantes à salade tempérées, avec des détails complets sur leur culture biologique."
+  },
+  {
+    "id": 53,
+    "title": "The Wild Garden.",
+    "author": "De. Bray. L.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Lecture intéressante."
+  },
+  {
+    "id": 54,
+    "title": "How to Enjoy your Weeds.",
+    "author": "Hatfield. A. W.",
+    "publisher": "",
+    "date": "1977",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Lecture intéressante."
+  },
+  {
+    "id": 55,
+    "title": "Eat the Weeds.",
+    "author": "Harris. B. C.",
+    "publisher": "",
+    "date": "1973",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Lecture intéressante."
+  },
+  {
+    "id": 56,
+    "title": "Complete Guide to Water Plants.",
+    "author": "Muhlberg. H.",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Traite d'un large éventail de plantes pour les régions tempérées (et les aquariums d'intérieur) avec de nombreuses informations sur les techniques de culture."
+  },
+  {
+    "id": 57,
+    "title": "Plants for Man.",
+    "author": "Schery. R. W.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Assez lisible mais peu complet. Traite de plantes du monde entier."
+  },
+  {
+    "id": 58,
+    "title": "Flora of Japan. (English translation)",
+    "author": "Ohwi. G.",
+    "publisher": "",
+    "date": "1965",
+    "isbn": "",
+    "rating": 5,
+    "comments": "L'ouvrage de référence. Excellent, mais pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 59,
+    "title": "Trees and Shrubs in Cornwall.",
+    "author": "Thurston.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Arbres et arbustes qui réussissent en Cornouailles, d'après les propres observations de l'auteur. Bon mais assez daté."
+  },
+  {
+    "id": 60,
+    "title": "Vascular Plants of the Pacific Northwest.",
+    "author": "Hitchcock. C. L.",
+    "publisher": "",
+    "date": "1955",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Flore standard de l'ouest de l'Amérique du Nord avec beaucoup d'informations sur les habitats, etc. Cinq gros volumes, pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 61,
+    "title": "A Dictionary of Plants Used by Man.",
+    "author": "Usher. G.",
+    "publisher": "",
+    "date": "1974",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Oubliez le titre sexiste, c'est l'un des meilleurs livres sur le sujet. Recense une très large gamme de plantes utiles du monde entier avec de très brèves indications sur leurs usages. Pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 62,
+    "title": "A Field Guide to N. American Edible Wild Plants.",
+    "author": "Elias. T. and Dykeman. P.",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Très lisible."
+  },
+  {
+    "id": 63,
+    "title": "Nuts.",
+    "author": "Howes. F. N.",
+    "publisher": "",
+    "date": "1948",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Plutôt ancien mais toujours un chef-d'œuvre. Comprend des sections sur les plantes tropicales et tempérées à noix comestibles ainsi qu'une section sur les plantes à noix en Grande-Bretagne. Très lisible."
+  },
+  {
+    "id": 64,
+    "title": "Vegetable Gums and Resins.",
+    "author": "Howes. F. N.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Très bon livre traitant du sujet de manière accessible."
+  },
+  {
+    "id": 65,
+    "title": "A Colour Atlas of Poisonous Plants.",
+    "author": "Frohne. D. and Pfänder. J.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent. Aborde des détails techniques mais de manière très lisible. Le meilleur ouvrage sur le sujet que j'aie rencontré jusqu'à présent."
+  },
+  {
+    "id": 66,
+    "title": "From Agar to Zenery.",
+    "author": "Freethy. R.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Très lisible, donne des détails sur les usages des plantes basés sur l'expérience personnelle de l'auteur."
+  },
+  {
+    "id": 67,
+    "title": "Berberis and Mahonia.",
+    "author": "Ahrendt.",
+    "publisher": "",
+    "date": "1961",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Pas pour le lecteur occasionnel, recense toutes les espèces connues de ces deux genres avec des descriptions botaniques et autres détails pertinents pour le botaniste."
+  },
+  {
+    "id": 68,
+    "title": "Mushrooms and other Fungi of Great Britain and Europe.",
+    "author": "Phillips. R.",
+    "publisher": "",
+    "date": "1981",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellentes photographies, donne également des détails sur les habitats et la comestibilité."
+  },
+  {
+    "id": 69,
+    "title": "Flora of Tierra del Fuego.",
+    "author": "Moore. D. M.",
+    "publisher": "",
+    "date": "1983",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Ouvrage de référence standard pour cette partie de l'Amérique du Sud. Excellents détails sur les habitats et quelques notes sur les usages des plantes."
+  },
+  {
+    "id": 70,
+    "title": "Lichens for Vegetable Dyeing.",
+    "author": "Bolton. E.",
+    "publisher": "",
+    "date": "1972",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Petit livre mais intéressant pour le lecteur occasionnel et l'enthousiaste."
+  },
+  {
+    "id": 71,
+    "title": "A California Flora.",
+    "author": "Munz.",
+    "publisher": "",
+    "date": "1959",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellente flore mais sans illustrations. Pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 72,
+    "title": "Manual of the Southeastern Flora.",
+    "author": "Small.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Commence à dater, couvre le sud-est de l'Amérique du Nord. Sans illustrations, pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 73,
+    "title": "Flora of the Cape Peninsula.",
+    "author": "Adamson. and Salter.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Bonne flore mais plutôt succincte sur les détails d'habitat. Pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 74,
+    "title": "Flora of the USSR.",
+    "author": "Komarov. V. L.",
+    "publisher": "",
+    "date": "1968",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Immense ouvrage (25 volumes ou plus) et traduction non encore achevée de la flore russe. Riche en informations sur les usages et habitats des plantes, mais ardu pour les lecteurs occasionnels."
+  },
+  {
+    "id": 75,
+    "title": "Shelter Trees and Hedges.",
+    "author": "Rosewarne experimental horticultural station.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Petit fascicule riche en informations sur les arbres et arbustes pour haies et brise-vents en zones maritimes exposées."
+  },
+  {
+    "id": 76,
+    "title": "Poisonous Plants in Britain and their Effects on Animals and Man.",
+    "author": "Cooper. M. and Johnson. A.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Se concentre principalement sur les effets des plantes toxiques sur le bétail."
+  },
+  {
+    "id": 77,
+    "title": "Eucalypts. (2 volumes.)",
+    "author": "Kelly. S.",
+    "publisher": "",
+    "date": "1969",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Livre très lisible (en deux volumes) sur les nombreuses espèces d'Eucalyptus en Australie."
+  },
+  {
+    "id": 78,
+    "title": "Propagation of Trees, Shrubs and Conifers.",
+    "author": "Sheat. W. G.",
+    "publisher": "",
+    "date": "1948",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Un peu daté mais bon ouvrage sur les techniques de propagation avec des détails spécifiques pour un large éventail de plantes."
+  },
+  {
+    "id": 79,
+    "title": "The World of Iridaceae",
+    "author": "Innes. C.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Traite de nombreuses plantes de la famille des Iridacées en donnant de brèves informations sur leur habitat et des notes sur leur culture. Bien illustré."
+  },
+  {
+    "id": 80,
+    "title": "Hardy Woody Plants from Seed.",
+    "author": "McMillan-Browse. P.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Ne traite pas de nombreuses espèces mais est très complet sur celles qu'il couvre. Pas pour une lecture occasionnelle."
+  },
+  {
+    "id": 81,
+    "title": "Conifers.",
+    "author": "Rushforth. K.",
+    "publisher": "",
+    "date": "1987",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Traite des conifères pouvant être cultivés en extérieur en Grande-Bretagne. Bonnes notes sur la culture et quelques informations sur les usages des plantes."
+  },
+  {
+    "id": 82,
+    "title": "Manual of the Trees of N. America.",
+    "author": "Sargent. C. S.",
+    "publisher": "",
+    "date": "1965",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Deux volumes, liste complète des arbres d'Amérique du Nord bien que légèrement dépassée. Bonnes informations sur les habitats, quelques détails sur les usages des plantes. Pas vraiment pour le lecteur occasionnel."
+  },
+  {
+    "id": 83,
+    "title": "Handbook of Cultivated Sedums.",
+    "author": "Evans. R. L.",
+    "publisher": "",
+    "date": "1983",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Traite du genre Sedum. Lecture assez facile, donne des détails de culture et quelques notes sur les habitats."
+  },
+  {
+    "id": 84,
+    "title": "A Field Guide to the Common and Interesting Plants of Baja California.",
+    "author": "Coyle. J. and Roberts. N. C.",
+    "publisher": "",
+    "date": "1975",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Petite flore de poche très lisible avec de bonnes illustrations, elle fournit de nombreuses utilisations des plantes."
+  },
+  {
+    "id": 85,
+    "title": "Edible Native Plants of the Rocky Mountains.",
+    "author": "Harrington. H. D.",
+    "publisher": "",
+    "date": "1967",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Un livre excellent. Très lisible, il présente les résultats des expériences de l’auteur sur les plantes comestibles indigènes."
+  },
+  {
+    "id": 86,
+    "title": "Gourds.",
+    "author": "Organ. J.",
+    "publisher": "",
+    "date": "1963",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Traite des courges et de leurs proches parents. Intéressant et lisible, il donne des techniques de culture et quelques détails sur les utilisations des plantes."
+  },
+  {
+    "id": 87,
+    "title": "Green Manures.",
+    "author": "Woodward. L. Burge. P.",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Cultures de plantes de couverture pour les régions tempérées. Beaucoup d’informations sur plusieurs espèces."
+  },
+  {
+    "id": 88,
+    "title": "The Garden. Volume 112.",
+    "author": "RHS.",
+    "publisher": "",
+    "date": "1987",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits d’informations tirés du magazine de la RHS. En particulier, des articles sur les plantes résistantes à l’armillaire, les légumes orientaux, les Cimicifuga spp, les Passiflora et les Cucurbitacées."
+  },
+  {
+    "id": 89,
+    "title": "Flowers of the Mediterranean.",
+    "author": "Polunin. O. and Huxley. A.",
+    "publisher": "",
+    "date": "1987",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Petite flore de poche très lisible et bien illustrée. Fournit quelques informations sur les utilisations des plantes."
+  },
+  {
+    "id": 90,
+    "title": "Bulbs",
+    "author": "Phillips. R. and Rix. M.",
+    "publisher": "",
+    "date": "1989",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Magnifiquement illustré, il donne de brefs détails sur la culture et l’habitat naturel."
+  },
+  {
+    "id": 91,
+    "title": "Alpine Plants of China.",
+    "author": "Zhang Jingwei.",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Un beau livre avec de jolies illustrations. Donne des habitats et quelques détails sur les utilisations des plantes."
+  },
+  {
+    "id": 92,
+    "title": "Early Uses of Californian Plants.",
+    "author": "Balls. E. K.",
+    "publisher": "",
+    "date": "1975",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un livre agréable et facile à lire."
+  },
+  {
+    "id": 93,
+    "title": "Flora of Turkey.",
+    "author": "Davis. P. H.",
+    "publisher": "",
+    "date": "1965",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Non destiné au lecteur occasionnel, c’est une œuvre immense en plusieurs volumes. Quelques détails sur les utilisations des plantes et leurs habitats."
+  },
+  {
+    "id": 94,
+    "title": "Common Edible and Useful Plants of the West.",
+    "author": "Sweet. M.",
+    "publisher": "",
+    "date": "1962",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Plantes sauvages utiles dans l’Ouest de l’Amérique du Nord. Guide de poche."
+  },
+  {
+    "id": 95,
+    "title": "Edible and Useful Wild Plants of the United States and Canada.",
+    "author": "Saunders. C. F.",
+    "publisher": "",
+    "date": "1976",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Plantes sauvages utiles d’Amérique. Guide de poche."
+  },
+  {
+    "id": 96,
+    "title": "Seaweed - A Users Guide.",
+    "author": "Surey-Gent. S. and Morris. G.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Traite des algues de Grande-Bretagne. Bonne couverture des périodes et des plantes comestibles, ainsi que d’autres utilisations."
+  },
+  {
+    "id": 97,
+    "title": "The Ethno-Botany of Pre-Columbian Peru.",
+    "author": "Towle. M. A.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un livre très intéressant couvrant beaucoup d’informations sur les utilisations des plantes en Amérique du Sud, bien que beaucoup de plantes ne conviennent pas aux régions tempérées."
+  },
+  {
+    "id": 98,
+    "title": "Seed Manual for Ornamental Trees and Shrubs.",
+    "author": "Gordon. A. G. and Rowe. D. C. f.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Guide très complet pour cultiver arbres et arbustes à partir de graines. Non destiné au lecteur occasionnel."
+  },
+  {
+    "id": 99,
+    "title": "Plants in British Columbian Indian Technology.",
+    "author": "Turner. N. J.",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent guide, lisible et bien documenté."
+  },
+  {
+    "id": 100,
+    "title": "Flowers of Europe - A Field Guide.",
+    "author": "Polunin. O.",
+    "publisher": "",
+    "date": "1969",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent guide de poche bien illustré pour ceux qui ont des poches très grandes. Donne également quelques détails sur les utilisations des plantes."
+  },
+  {
+    "id": 101,
+    "title": "Edible Wild Fruits and Nuts of Canada.",
+    "author": "Turner. N. J. and Szczawinski. A.",
+    "publisher": "",
+    "date": "1978",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Guide très lisible sur quelques plantes sauvages comestibles du Canada."
+  },
+  {
+    "id": 102,
+    "title": "Native Harvests.",
+    "author": "Kavasch. B.",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Un autre guide sur les plantes sauvages comestibles d’Amérique."
+  },
+  {
+    "id": 103,
+    "title": "Flowering Plants of the World.",
+    "author": "Haywood. V. H.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Très lisible et bien illustré, il classe les plantes par familles en donnant les caractéristiques diagnostiques de base et quelques détails sur leurs utilisations."
+  },
+  {
+    "id": 104,
+    "title": "The Garden. Volume 111.",
+    "author": "RHS.",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits d’informations tirés du magazine de la RHS, incluant un article sur le Crambe maritima et un autre sur plusieurs espèces considérées comme tendres qui poussent dans un jardin du sud du Devon."
+  },
+  {
+    "id": 105,
+    "title": "Tanaka's Cyclopaedia of Edible Plants of the World.",
+    "author": "Tanaka. T.",
+    "publisher": "",
+    "date": "1976",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Le guide le plus complet sur les plantes comestibles que j’aie rencontré. Cependant, chaque espèce n’est que brièvement décrite et certaines entrées sont plus que douteuses. Non destiné au lecteur occasionnel."
+  },
+  {
+    "id": 106,
+    "title": "The Dictionary of Useful Plants.",
+    "author": "Coon. N.",
+    "publisher": "",
+    "date": "1975",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Lecture intéressante mais peu détaillée."
+  },
+  {
+    "id": 107,
+    "title": "A Key to Eucalypts in Britain and Ireland.",
+    "author": "Brooker. M. I.",
+    "publisher": "",
+    "date": "1983",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Brochure de la Commission forestière donnant des détails sur les espèces d’Eucalyptus les plus couramment cultivées en Grande-Bretagne. Bon guide d’identification."
+  },
+  {
+    "id": 108,
+    "title": "Garden Plants Valuable to Bees.",
+    "author": "International Bee Research Association.",
+    "publisher": "",
+    "date": "1981",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Le titre en dit long."
+  },
+  {
+    "id": 109,
+    "title": "Plantae Wilsonae.",
+    "author": "Wilson. E. H.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Détails sur les plantes collectées par le collecteur E. H. Wilson lors de ses voyages en Chine. Donne quelques habitats. Non destiné au lecteur occasionnel."
+  },
+  {
+    "id": 110,
+    "title": "Rubber: Botany, Cultivation and Utilization.",
+    "author": "Polhamus. L. G.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Principalement des plantes tropicales avec une petite section sur les plantes tempérées pour le caoutchouc."
+  },
+  {
+    "id": 111,
+    "title": "Popular Hardy Perennials.",
+    "author": "Sanders. T. W.",
+    "publisher": "",
+    "date": "1926",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Une gamme assez large de plantes vivaces pouvant être cultivées en Grande-Bretagne et comment les cultiver."
+  },
+  {
+    "id": 112,
+    "title": "A Summary of the Literature on Milkweeds (Asclepias spp) and their utilization.",
+    "author": "Whiting. A. G.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Document technique couvrant les nombreux usages du genre Asclepias."
+  },
+  {
+    "id": 113,
+    "title": "The Reference Manual of Woody Plant Propagation.",
+    "author": "Dirr. M. A. and Heuser. M. W.",
+    "publisher": "",
+    "date": "1987",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Un livre très détaillé sur la propagation des arbres. Non destiné au lecteur occasionnel."
+  },
+  {
+    "id": 114,
+    "title": "The Plant Wealth of Iraq.",
+    "author": "Chakravarty. H. L.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Il est surprenant de voir combien de ces plantes peuvent être cultivées en Grande-Bretagne. Un livre très lisible sur les plantes utiles d’Irak."
+  },
+  {
+    "id": 115,
+    "title": "The Useful Plants of Great Britain.",
+    "author": "Johnson. C. P.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Écrit il y a environ cent ans, mais reste un très bon guide des plantes utiles de Grande-Bretagne."
+  },
+  {
+    "id": 116,
+    "title": "Oriental Herbs and Vegetables, Vol 39 No. 2.",
+    "author": "Brooklyn Botanic Garden",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Une petite brochure regorgeant d’informations."
+  },
+  {
+    "id": 117,
+    "title": "The Book of Edible Nuts.",
+    "author": "Rosengarten. jnr. F.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Guide très lisible et complet. Bien illustré."
+  },
+  {
+    "id": 118,
+    "title": "Ethnobotany of Western Washington.",
+    "author": "Gunther. E.",
+    "publisher": "",
+    "date": "1981",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Petit livre, bon guide des plantes utiles dans l’Ouest de l’Amérique du Nord."
+  },
+  {
+    "id": 119,
+    "title": "Cultivated Fruits of Britain.",
+    "author": "Roach. F. A.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 2,
+    "comments": ""
+  },
+  {
+    "id": 120,
+    "title": "The Plantsman. Vol. 2. 1980 - 1981.",
+    "author": "?",
+    "publisher": "",
+    "date": "1980",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue donnant des détails de culture et d’autres notes sur certaines plantes utiles, dont Billardiera spp, Calochortus spp et Drimys spp."
+  },
+  {
+    "id": 121,
+    "title": "The Plantsman. Vol. 3. 1981 - 1982.",
+    "author": "?",
+    "publisher": "",
+    "date": "1981",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue donnant des détails de culture et d’autres notes sur certaines plantes utiles."
+  },
+  {
+    "id": 122,
+    "title": "The Plantsman. Vol. 1. 1979 - 1980.",
+    "author": "?",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue donnant des détails de culture et d’autres notes sur certaines plantes utiles. Un bon article sur la floraison des bambous."
+  },
+  {
+    "id": 123,
+    "title": "Encyclopaedia Britannica. 15th edition.",
+    "author": "?",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Contient quelques éléments intéressants pour le projet plantes."
+  },
+  {
+    "id": 124,
+    "title": "The Garden. Volume 113.",
+    "author": "RHS.",
+    "publisher": "",
+    "date": "1988",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits du magazine de la RHS, incluant des détails sur les espèces de Podophyllum, Canna et Protea."
+  },
+  {
+    "id": 125,
+    "title": "The Plantsman. Vol. 5. 1983 - 1984.",
+    "author": "?",
+    "publisher": "",
+    "date": "1983",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue apportant des détails de culture et d’autres notes sur certaines plantes utiles."
+  },
+  {
+    "id": 126,
+    "title": "The Plantsman. Vol. 6. 1984 - 1985.",
+    "author": "?",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue apportant des détails de culture et d’autres notes sur certaines plantes utiles, dont les espèces d’Actinidia et de Wisteria."
+  },
+  {
+    "id": 127,
+    "title": "The Plantsman. Vol. 7. 1985 - 1986.",
+    "author": "?",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue apportant des détails de culture et d’autres notes sur certaines plantes utiles."
+  },
+  {
+    "id": 128,
+    "title": "Plants of New Zealand.",
+    "author": "Laing. and Blackwell.",
+    "publisher": "",
+    "date": "1907",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Ancienne flore de Nouvelle-Zélande au style accessible. Quelques détails sur les usages des plantes."
+  },
+  {
+    "id": 129,
+    "title": "Alpine Garden Society Bulletin. Volume 56.",
+    "author": "?",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Extraits de la revue. Quelques détails sur les espèces de Corydalis."
+  },
+  {
+    "id": 130,
+    "title": "The Plantsman. Vol. 4. 1982 - 1983.",
+    "author": "?",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue apportant des détails de culture et d’autres notes sur certaines plantes utiles, dont Distylium racemosum et quelques membres vivaces de la famille des Berberidaceae."
+  },
+  {
+    "id": 131,
+    "title": "Willows.",
+    "author": "Warren-Wren. S. C.",
+    "publisher": "",
+    "date": "1972",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Guide accessible sur les saules."
+  },
+  {
+    "id": 132,
+    "title": "Fruits of the Earth.",
+    "author": "Bianchini. F., Corbetta. F. and Pistoia. M.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "De belles photos, un livre très agréable à lire."
+  },
+  {
+    "id": 133,
+    "title": "Growing from Seed. Volume 1.",
+    "author": "Rice. G. (Editor)",
+    "publisher": "",
+    "date": "1987",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Magazine très accessible regorgeant d’informations sur la multiplication."
+  },
+  {
+    "id": 134,
+    "title": "Growing from Seed. Volume 2.",
+    "author": "Rice. G. (Editor)",
+    "publisher": "",
+    "date": "1988",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Magazine très accessible regorgeant d’informations sur la multiplication. Un article intéressant sur Ensete ventricosum."
+  },
+  {
+    "id": 135,
+    "title": "The Plantsman. Vol.8. 1986 - 1987.",
+    "author": "?",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue apportant des détails de culture et d’autres notes sur certaines plantes utiles, dont des Cucurbitaceae."
+  },
+  {
+    "id": 136,
+    "title": "Kew Bulletin. 1909",
+    "author": "Royal Botanic Gardens, Kew.",
+    "publisher": "",
+    "date": "1909",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un article intéressant sur la culture du riz sauvage, Zizania aquatica et Z. latifolia."
+  },
+  {
+    "id": 137,
+    "title": "The Plantsman. Vol. 9. 1986 - 1987.",
+    "author": "?",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Extraits de la revue apportant des détails de culture et d’autres notes sur certaines plantes utiles, dont les espèces de Carya et Crocus sativus."
+  },
+  {
+    "id": 138,
+    "title": "Growing from Seed. Volume 3.",
+    "author": "Bird. R. (Editor)",
+    "publisher": "",
+    "date": "1989",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Magazine très accessible regorgeant d’informations sur la multiplication."
+  },
+  {
+    "id": 139,
+    "title": "Flora of Chile. (in Spanish)",
+    "author": "?",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Quelques informations sur les plantes utiles du Chili."
+  },
+  {
+    "id": 140,
+    "title": "Siberian Ginseng.",
+    "author": "Kamen. B.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Informations détaillées pour le grand public sur cette plante médicinale largement utilisée en Orient et en Russie."
+  },
+  {
+    "id": 141,
+    "title": "Alternative Enterprises for Agriculture in the UK.",
+    "author": "Carruthers. S. P. (Editor)",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Quelques cultures commerciales alternatives suggérées pour la Grande-Bretagne. Accessible. Produit par un groupe d’étude universitaire."
+  },
+  {
+    "id": 142,
+    "title": "Plants Consumed by Man.",
+    "author": "Brouk. B.",
+    "publisher": "",
+    "date": "1975",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Accessible mais peu complet."
+  },
+  {
+    "id": 143,
+    "title": "Lilies - Their Culture and Management.",
+    "author": "Woodcock. and Coutts.",
+    "publisher": "",
+    "date": "1935",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un classique, mais dépassé. Traite du genre Lilium."
+  },
+  {
+    "id": 144,
+    "title": "Wild Food in Australia.",
+    "author": "Cribb. A. B. and J. W.",
+    "publisher": "",
+    "date": "1976",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Un très bon guide de poche."
+  },
+  {
+    "id": 145,
+    "title": "Forest Flora of Srinagar.",
+    "author": "Singh. Dr. G. and Kachroo. Prof. Dr. P.",
+    "publisher": "",
+    "date": "1976",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Bonne flore de l’ouest de l’Himalaya, mais mal illustrée. Quelques informations sur les usages des plantes."
+  },
+  {
+    "id": 146,
+    "title": "A Manual of Indian Timbers.",
+    "author": "Gamble. J. S.",
+    "publisher": "",
+    "date": "1972",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Rédigé au siècle dernier, mais toujours un classique, offrant beaucoup d’informations sur les usages et habitats des arbres indiens. Non destiné au lecteur occasionnel."
+  },
+  {
+    "id": 147,
+    "title": "A Barefoot Doctors Manual.",
+    "author": "?",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Un herbier très accessible de Chine, associant des méthodes modernes à des méthodes traditionnelles chinoises."
+  },
+  {
+    "id": 148,
+    "title": "Herbs of Greece.",
+    "author": "Niebuhr. A. D.",
+    "publisher": "",
+    "date": "1970",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un agréable petit livre sur les herbes grecques."
+  },
+  {
+    "id": 149,
+    "title": "Trees of Central Texas.",
+    "author": "Vines. R. A.",
+    "publisher": "",
+    "date": "1987",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Assez accessible, il fournit des détails sur les habitats et certains usages des arbres poussant au Texas."
+  },
+  {
+    "id": 150,
+    "title": "Handbook of the Rubi of Great Britain and Ireland.",
+    "author": "Watson. W. C. R.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Il existe des centaines d’espèces légèrement différentes de ronces communes en Grande-Bretagne. Ce livre s’adresse aux passionnés."
+  },
+  {
+    "id": 151,
+    "title": "Corean Flora.",
+    "author": "Wilson. E. H. and Trollope. M. N.",
+    "publisher": "",
+    "date": "1918",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Un très petit manuel qui donne quelques informations sur les plantes de Corée."
+  },
+  {
+    "id": 152,
+    "title": "Australian Medicinal Plants.",
+    "author": "Lassak. E. V. and McCarthy. T.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Un excellent guide accessible sur le sujet."
+  },
+  {
+    "id": 153,
+    "title": "Economic Native Plants of New Zealand.",
+    "author": "Brooker. S. G., Cambie. R. C. and Cooper. R. C.",
+    "publisher": "",
+    "date": "1991",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un livre intéressant et accessible sur les plantes utiles de Nouvelle-Zélande."
+  },
+  {
+    "id": 154,
+    "title": "Flora of Victoria.",
+    "author": "Ewart. A. J.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 1,
+    "comments": "Une flore de l’est de l’Australie, assez succincte en informations utiles pour le projet plantes."
+  },
+  {
+    "id": 155,
+    "title": "Flowers of the Southwest Mountains.",
+    "author": "Arnberger. L. P.",
+    "publisher": "",
+    "date": "1968",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un agréable petit guide de poche sur les plantes sauvages des Rocheuses méridionales américaines."
+  },
+  {
+    "id": 156,
+    "title": "Useful Wild Plants in Australia.",
+    "author": "Cribb. A. B. and J. W.",
+    "publisher": "",
+    "date": "1981",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Un livre très accessible."
+  },
+  {
+    "id": 157,
+    "title": "Australian Native Plants.",
+    "author": "Wrigley. J. W. and Fagg. M.",
+    "publisher": "",
+    "date": "1988",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Un beau livre, écrit pour encourager les jardiniers australiens à cultiver leurs plantes indigènes. Quelques informations pour le projet plantes."
+  },
+  {
+    "id": 158,
+    "title": "Forest Flora of Chakrata, Dehra Dun and Saharanpur.",
+    "author": "Gupta. B. L.",
+    "publisher": "",
+    "date": "1945",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Bonne flore des forêts du centre de l’Himalaya, peu illustrée. Non destinée au lecteur occasionnel."
+  },
+  {
+    "id": 159,
+    "title": "Wild Food Plants of Indiana.",
+    "author": "McPherson. A. and S.",
+    "publisher": "",
+    "date": "1977",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Un agréable guide de poche sur cette région des États-Unis."
+  },
+  {
+    "id": 160,
+    "title": "Wonder Crops. 1987.",
+    "author": "Natural Food Institute,",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Lecture captivante, publication annuelle. Certains rapports semblent quelque peu exagérés."
+  },
+  {
+    "id": 161,
+    "title": "Food Plants of the N. American Indians. Publication no. 237.",
+    "author": "Yanovsky. E.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Guide complet mais très concis. Non destiné au lecteur occasionnel."
+  },
+  {
+    "id": 162,
+    "title": "Ornamental Grasses.",
+    "author": "Grounds. R.",
+    "publisher": "",
+    "date": "1989",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Détails de culture de nombreuses graminées et bambous. Bien illustré."
+  },
+  {
+    "id": 163,
+    "title": "Lilies and Related Plants.",
+    "author": "RHS Lily Group.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "De nombreux détails intéressants sur les plantes de la famille des Liliaceae (au sens large et ancien)."
+  },
+  {
+    "id": 164,
+    "title": "Growing from Seed. Volume 4.",
+    "author": "Bird. R. (Editor)",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Magazine très accessible regorgeant d’informations sur la multiplication. Comporte un bon article sur les Yuccas, un sur les armoises (Artemesia spp) et un autre sur le cerfeuil tubéreux (Chaerophyllum bulbosum)."
+  },
+  {
+    "id": 165,
+    "title": "The Dictionary of Modern Herbalism.",
+    "author": "Mills. S. Y.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent petit herbier."
+  },
+  {
+    "id": 166,
+    "title": "The Milder Garden.",
+    "author": "Taylor. J.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Bon ouvrage sur des plantes que l’on ne savait pas pouvoir cultiver en extérieur en Grande-Bretagne."
+  },
+  {
+    "id": 167,
+    "title": "A Field Guide to Australian Trees.",
+    "author": "Holliday. I. and Hill. R.",
+    "publisher": "",
+    "date": "1974",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Livre très illustré et très accessible, mais ne contient pas beaucoup d’informations pour le projet de plantes."
+  },
+  {
+    "id": 168,
+    "title": "Nature's Colors - Dyes from Plants.",
+    "author": "Grae. I.",
+    "publisher": "",
+    "date": "1974",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent ouvrage très accessible sur la teinture."
+  },
+  {
+    "id": 169,
+    "title": "A Weavers Garden.",
+    "author": "Buchanan. R.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Aborde tous les aspects de la culture de vos propres vêtements, des plantes à fibres aux teintures."
+  },
+  {
+    "id": 170,
+    "title": "Ground Cherries, Husk Tomatoes and Tomatilloes.",
+    "author": "Dremann. C. G.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Petit fascicule, mais traite plusieurs espèces en profondeur."
+  },
+  {
+    "id": 171,
+    "title": "Economic Botany.",
+    "author": "Hill. A. F.",
+    "publisher": "",
+    "date": "1952",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Peu exhaustif, mais très accessible et fournit quelques détails sur les plantes qu’il couvre."
+  },
+  {
+    "id": 172,
+    "title": "Discovering Wild Plants - Alaska, W. Canada and the Northwest.",
+    "author": "Schofield. J. J.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Guide agréable sur certaines plantes utiles de cette région."
+  },
+  {
+    "id": 173,
+    "title": "Native Edible Plants of New Zealand.",
+    "author": "Crowe. A.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Ouvrage très bien écrit et illustré, basé sur les propres expériences de l’auteur vivant avec un régime alimentaire autochtone."
+  },
+  {
+    "id": 174,
+    "title": "Atlas of Medicinal Plants.",
+    "author": "Kariyone. T.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Bon herbier japonais."
+  },
+  {
+    "id": 175,
+    "title": "Focus on Plants. Volume 5. (formerly 'Growing from seed')",
+    "author": "Bird. R. (Editor)",
+    "publisher": "",
+    "date": "1991",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Magazine très accessible regorgeant d’informations sur la multiplication. Comporte un bon article sur les Corydalis spp."
+  },
+  {
+    "id": 176,
+    "title": "Handbook of Chinese Herbs and Formulas.",
+    "author": "Yeung. Him-Che.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent herbier chinois fournissant des informations sur plus de 500 espèces. Plutôt technique et probablement mieux adapté aux utilisateurs expérimentés de plantes médicinales."
+  },
+  {
+    "id": 177,
+    "title": "Plants for Human Consumption.",
+    "author": "Kunkel. G.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent ouvrage pour les passionnés. Liste exhaustive de noms latins avec une brève liste des parties comestibles."
+  },
+  {
+    "id": 178,
+    "title": "Chinese Materia Medica.",
+    "author": "Stuart. Rev. G. A.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Traduction d’un ancien herbier chinois. Fascinant."
+  },
+  {
+    "id": 179,
+    "title": "Famine Foods of the Chiu-Huang Pen-ts'ao.",
+    "author": "Reid. B. E.",
+    "publisher": "",
+    "date": "1977",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Traduction d’un ancien ouvrage chinois sur les aliments sauvages comestibles. Fascinant."
+  },
+  {
+    "id": 180,
+    "title": "Yunnan Camellias of China.",
+    "author": "Kunming Inst. of Botany.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Nombreuses informations et bonnes photos."
+  },
+  {
+    "id": 181,
+    "title": "Meet Flora Mexicana.",
+    "author": "Pesman. M. W.",
+    "publisher": "",
+    "date": "1962",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Flore très accessible mais plutôt faible sur le plan botanique. Quelques notes sur des plantes utiles."
+  },
+  {
+    "id": 182,
+    "title": "Ornamental Shrubs, Climbers and Bamboos.",
+    "author": "Thomas. G. S.",
+    "publisher": "",
+    "date": "1992",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Présente un large éventail de plantes avec une brève description, principalement axée sur leur valeur ornementale, mais aussi généralement sur les détails de culture et les variétés."
+  },
+  {
+    "id": 183,
+    "title": "Cornucopia - A Source Book of Edible Plants.",
+    "author": "Facciola. S.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent. Contient un très large éventail de plantes alimentaires conventionnelles et non conventionnelles (y compris tropicales) et où les obtenir (principalement des pépinières nord-américaines, mais aussi des instituts de recherche et de nombreuses autres pépinières du monde entier)."
+  },
+  {
+    "id": 184,
+    "title": "Shrubs.",
+    "author": "Phillips. R. & Rix. M.",
+    "publisher": "",
+    "date": "1989",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellentes photographies et description concise de 1 900 espèces et cultivars."
+  },
+  {
+    "id": 185,
+    "title": "Conifers in the British Isles.",
+    "author": "Mitchell. A. F.",
+    "publisher": "",
+    "date": "1975",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Un peu dépassé (première publication en 1972), mais excellent guide sur la croissance des différentes espèces de conifères en Grande-Bretagne avec localisation des arbres."
+  },
+  {
+    "id": 186,
+    "title": "Planting Native Trees and Shrubs.",
+    "author": "Beckett. G. and K.",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent guide des arbres et arbustes indigènes de Grande-Bretagne, avec de nombreux détails sur les plantes."
+  },
+  {
+    "id": 187,
+    "title": "Perennials Volumes 1 and 2.",
+    "author": "Phillips. R. & Rix. M.",
+    "publisher": "",
+    "date": "1991",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Photographies de plus de 3 000 espèces et cultivars de plantes ornementales, accompagnées de brèves notes de culture, de détails sur l’habitat, etc."
+  },
+  {
+    "id": 188,
+    "title": "The RHS Gardener's Encyclopedia of Plants and Flowers",
+    "author": "Brickell. C.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Excellente série de photographies, quelques détails de culture, mais très peu d’informations sur les usages des plantes."
+  },
+  {
+    "id": 189,
+    "title": "Plant Fibres for Papermaking.",
+    "author": "Bell. L. A.",
+    "publisher": "",
+    "date": "1988",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Bonne section pratique sur la fabrication de papier à petite échelle, plus des détails sur environ 75 espèces (dont plusieurs tropicales) pouvant être utilisées."
+  },
+  {
+    "id": 190,
+    "title": "The Dry Garden.",
+    "author": "Chatto. B.",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Bonne liste de plantes résistantes à la sécheresse avec des détails sur leur culture."
+  },
+  {
+    "id": 191,
+    "title": "Letter from Crarae Garden, March 1993.",
+    "author": "",
+    "publisher": "",
+    "date": "1993",
+    "isbn": "",
+    "rating": 1,
+    "comments": "Liste des espèces de Nothofagus cultivées au jardin de Crarae en Écosse."
+  },
+  {
+    "id": 192,
+    "title": "Narcotic Plants",
+    "author": "Emboden. W.",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Nombreuses informations sur l’histoire, la chimie et l’usage des plantes narcotiques, y compris les hallucinogènes, stimulants, enivrants et hypnotiques."
+  },
+  {
+    "id": 193,
+    "title": "Wild Food Plants of Australia.",
+    "author": "Low. T.",
+    "publisher": "",
+    "date": "1989",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Présentation claire, informations précises et bonnes photographies. Lecture intéressante pour le lecteur occasionnel comme pour l’enthousiaste."
+  },
+  {
+    "id": 194,
+    "title": "Wild Fruits of the Sub-Himalayan Region.",
+    "author": "Parmar. C. and Kaushal. M.K.",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Contient de nombreuses informations sur environ 25 espèces de plantes à fruits de l’Himalaya, dont toutes ne conviennent pas aux zones tempérées froides."
+  },
+  {
+    "id": 195,
+    "title": "The Book of Bamboo",
+    "author": "Farrelly. D.",
+    "publisher": "",
+    "date": "1984",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Très accessible, fournissant de nombreuses informations sur les usages des bambous, tant tempérés que tropicaux."
+  },
+  {
+    "id": 196,
+    "title": "Lost Crops of the Incas",
+    "author": "Popenoe. H. et al",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent ouvrage. Très accessible, riche en informations et en belles images de plantes alimentaires peu connues d’Amérique du Sud."
+  },
+  {
+    "id": 197,
+    "title": "Ground Cover Plants.",
+    "author": "Royal Horticultural Society.",
+    "publisher": "",
+    "date": "1989",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit fascicule pratique de la RHS."
+  },
+  {
+    "id": 198,
+    "title": "Journal of the Arnold Arboretum. Volume 32.",
+    "author": "Li. H. L.",
+    "publisher": "",
+    "date": "1952",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Monographie du genre Actinidia."
+  },
+  {
+    "id": 199,
+    "title": "Willows - The Genus Salix.",
+    "author": "Newsholme. C.",
+    "publisher": "",
+    "date": "1992",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Ouvrage très accessible sur le genre."
+  },
+  {
+    "id": 200,
+    "title": "The New RHS Dictionary of Gardening. 1992.",
+    "author": "Huxley. A.",
+    "publisher": "",
+    "date": "1992",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent et très complet, bien qu’il comporte quelques erreurs. Accessible mais aussi très détaillé."
+  },
+  {
+    "id": 201,
+    "title": "A - Z of Companion Planting.",
+    "author": "Allardice.P.",
+    "publisher": "",
+    "date": "1993",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Ouvrage bien produit et très accessible."
+  },
+  {
+    "id": 202,
+    "title": "Climbers and Wall Shrubs.",
+    "author": "Davis. B.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Contient des informations sur 2 000 espèces et cultivars, avec des détails sur leurs exigences de culture. Le texte est concis mais informatif."
+  },
+  {
+    "id": 203,
+    "title": "Alliums. The Ornamental Onions.",
+    "author": "Davies. D.",
+    "publisher": "",
+    "date": "1992",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Traite environ 200 espèces d’Alliums. Section très courte sur leurs usages, mais bonnes informations sur leurs besoins de culture."
+  },
+  {
+    "id": 204,
+    "title": "Flora of Canada",
+    "author": "Livingstone. B.",
+    "publisher": "",
+    "date": "1978",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Ouvrage en 4 volumes qui ne traite pas des usages des plantes mais fournit des descriptions et des habitats."
+  },
+  {
+    "id": 205,
+    "title": "Hemerocallis. Day Lilies.",
+    "author": "Erhardt. W.",
+    "publisher": "",
+    "date": "1992",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Ouvrage complet sur les espèces avec une courte section sur leurs usages."
+  },
+  {
+    "id": 206,
+    "title": "Oriental Vegetables",
+    "author": "Larkcom J.",
+    "publisher": "",
+    "date": "1991",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Bien écrit et très informatif."
+  },
+  {
+    "id": 207,
+    "title": "The History and Folklore of North American Wild Flowers.",
+    "author": "Coffey. T.",
+    "publisher": "",
+    "date": "1993",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Lecture agréable, riche en informations sur les usages des plantes."
+  },
+  {
+    "id": 208,
+    "title": "Plants for Ground Cover",
+    "author": "Thomas. G. S.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent ouvrage détaillé sur le sujet, très complet."
+  },
+  {
+    "id": 209,
+    "title": "Handbook of the Bach Flower Remedies",
+    "author": "Chancellor. P. M.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Détaille les 38 remèdes ainsi que la manière et le lieu de les prescrire."
+  },
+  {
+    "id": 210,
+    "title": "Aromatherapy - A guide for home use.",
+    "author": "Westwood. C.",
+    "publisher": "",
+    "date": "1993",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent petit guide de poche très concis."
+  },
+  {
+    "id": 211,
+    "title": "Wild Flowers of Kashmir",
+    "author": "Coventry. B. O.",
+    "publisher": "",
+    "date": "1923",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit guide de poche agréable sur 50 fleurs sauvages du Cachemire. Il s'agit du premier tome sur trois, les deux autres volumes n'ont pas été consultés."
+  },
+  {
+    "id": 212,
+    "title": "A Field Guide to Rocky Mountain Wildflowers",
+    "author": "Craighead. J., Craighead. F. and Davis. R.",
+    "publisher": "",
+    "date": "1963",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent petit guide de poche sur la région, couvrant 590 espèces et offrant souvent des détails sur leurs usages."
+  },
+  {
+    "id": 213,
+    "title": "Earth Medicine, Earth Food.",
+    "author": "Weiner. M. A.",
+    "publisher": "",
+    "date": "1980",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Livre agréable à lire mais difficile à consulter pour une plante en particulier, car il est divisé en sections distinctes selon les usages médicinaux et une section sur les plantes comestibles. Les noms communs sont utilisés au lieu des noms botaniques."
+  },
+  {
+    "id": 214,
+    "title": "The New Plantsman. Volume 1, 1994.",
+    "author": "Matthews. V.",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Magazine trimestriel contenant des articles sur *Himalayacalamus hookerianus*, des euphorbes rustiques et un excellent article sur *Hippophae* spp."
+  },
+  {
+    "id": 215,
+    "title": "The Natural History Programme 16th September 1994.",
+    "author": "BBC",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Compte rendu d'une émission de radio 4 sur la valeur de la renouée du Japon pour la faune britannique."
+  },
+  {
+    "id": 216,
+    "title": "Ethnobotany of the Hopi",
+    "author": "Whiting. A. F.",
+    "publisher": "",
+    "date": "1939",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Très bon guide des usages des plantes des Indiens Hopi d'Amérique du Nord."
+  },
+  {
+    "id": 217,
+    "title": "Les Salades Sauvages",
+    "author": "Les Ecologistes de l'Euzière",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit livre agréable sur quelques salades sauvages en France. Rédigé en français."
+  },
+  {
+    "id": 218,
+    "title": "Medicinal Plants of China",
+    "author": "Duke. J. A. and Ayensu. E. S.",
+    "publisher": "",
+    "date": "1985",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Détaille plus de 1 200 plantes médicinales de Chine et donne de brèves informations sur leurs usages. Inclut souvent une analyse ou au moins une liste de constituants. Difficile à aborder si le sujet ne vous intéresse pas."
+  },
+  {
+    "id": 219,
+    "title": "Gardening on Walls",
+    "author": "Grey-Wilson. C. & Matthews. V.",
+    "publisher": "",
+    "date": "1983",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit livre agréable sur les plantes à cultiver contre les murs et une petite section sur les plantes pouvant pousser dans les murs."
+  },
+  {
+    "id": 220,
+    "title": "Bamboos of Nepal",
+    "author": "Stapleton. C.",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent petit livret qui examine en détail les bambous natifs du Népal, y compris leurs usages."
+  },
+  {
+    "id": 221,
+    "title": "Campanulas - their cultivation and classification.",
+    "author": "Crook. H. Clifford.",
+    "publisher": "",
+    "date": "1951",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Le traitement le plus complet du genre jamais écrit (2002)."
+  },
+  {
+    "id": 222,
+    "title": "A Field Guide to Medicinal Plants. Eastern and Central N. America.",
+    "author": "Foster. S. & Duke. J. A.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Ouvrage concis traitant de près de 500 espèces. Une illustration de chaque plante est incluse ainsi que des photographies en couleur d'environ 100 espèces. Très bon comme guide de terrain, il ne donne que de brèves informations sur les propriétés médicinales des plantes."
+  },
+  {
+    "id": 223,
+    "title": "Vegetable Tannins",
+    "author": "Rottsieper. E.H.W.",
+    "publisher": "",
+    "date": "1946",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Traité assez détaillé sur les principales sources de tanins végétaux."
+  },
+  {
+    "id": 224,
+    "title": "Agnus Castus",
+    "author": "Bartram. T.",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Brochure résumant les vertus médicinales de *Vitex agnus-castus*."
+  },
+  {
+    "id": 225,
+    "title": "The New Plantsman. Volume 2, 1995.",
+    "author": "Knees. S.",
+    "publisher": "",
+    "date": "1995",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Magazine trimestriel contenant des articles sur les espèces de *Coprosma*."
+  },
+  {
+    "id": 226,
+    "title": "Identification Guide to the Trees of Canada",
+    "author": "Lauriault. J.",
+    "publisher": "",
+    "date": "1989",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Très bon pour l'identification par les non-experts, le livre contient également beaucoup d'informations sur les usages des plantes."
+  },
+  {
+    "id": 227,
+    "title": "Trees of North Texas",
+    "author": "Vines. R.A.",
+    "publisher": "",
+    "date": "1982",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Guide agréable sur la région, contenant des descriptions des plantes et de leurs habitats ainsi qu'un bon nombre d'informations sur leurs usages."
+  },
+  {
+    "id": 228,
+    "title": "Flora of the Great Plains.",
+    "author": "McGregor. R. L. & Barkley. T. M.",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Source utile sur les habitats."
+  },
+  {
+    "id": 229,
+    "title": "The Complete Trees of N. America. Field Guide and Natural History.",
+    "author": "Elias. T.",
+    "publisher": "",
+    "date": "1980",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Très bon guide concis. Fournit des habitats, de bonnes descriptions, des cartes de répartition et quelques usages. Inclut également de nombreux arbustes pouvant occasionnellement atteindre des proportions d'arbres."
+  },
+  {
+    "id": 230,
+    "title": "Hardy Orchids. Orchids for the Garden and Frost-free Greenhouse.",
+    "author": "Cribb. P. & Bailes. C.",
+    "publisher": "",
+    "date": "1989",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent livre sur les orchidées pouvant être cultivées en extérieur sous climat tempéré, avec de nombreuses informations sur leur culture. Très peu d'informations sur leurs usages."
+  },
+  {
+    "id": 231,
+    "title": "Palms for Cooler Climates.",
+    "author": "McMillan-Browse. P.",
+    "publisher": "",
+    "date": "1993",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent petit livret sur le sujet, bien qu'il ne mentionne pas beaucoup d'usages des plantes."
+  },
+  {
+    "id": 232,
+    "title": "The Complete Homeopathy Handbook.",
+    "author": "Castro. M.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Guide concis pour débutants sur le sujet. Très accessible."
+  },
+  {
+    "id": 233,
+    "title": "Perennial Garden Plants",
+    "author": "Thomas. G. S.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Guide concis sur une large gamme de vivaces. Nombreux conseils de culture, peu d'informations sur les usages des plantes."
+  },
+  {
+    "id": 234,
+    "title": "Radio 4 Farming Programme, 25/08/95.",
+    "author": "-",
+    "publisher": "",
+    "date": "1995",
+    "isbn": "",
+    "rating": 1,
+    "comments": "Article sur le potentiel de *Coriandrum sativum* comme culture oléagineuse."
+  },
+  {
+    "id": 235,
+    "title": "An Illustrated Flora of the Northern United States and Canada",
+    "author": "Britton. N. L. Brown. A.",
+    "publisher": "",
+    "date": "1970",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Réédition d'une flore de 1913, mais toujours très utile."
+  },
+  {
+    "id": 236,
+    "title": "Manual of the Grasses of the United States",
+    "author": "Hitchcock. A. S.",
+    "publisher": "",
+    "date": "1971",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Belle flore complète, bien que légèrement datée. De belles illustrations au trait de chaque plante, ainsi qu'une brève idée de l'habitat et quelques notes sur les usages des plantes. Pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 237,
+    "title": "Ginkgo. Elixir of Youth.",
+    "author": "Hobbs. C.",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Examine en détail les vertus médicinales et mentionne certains autres usages des plantes. Les informations sur l'usage traditionnel chinois et l'usage en herboristerie moderne sont étayées par une bibliographie extensive."
+  },
+  {
+    "id": 238,
+    "title": "Encyclopaedia of Herbs and their Uses.",
+    "author": "Bown. D.",
+    "publisher": "",
+    "date": "1995",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Ouvrage très bien présenté et informatif sur les herbes du monde entier. Contenu adapté aussi bien au lecteur occasionnel qu'à l'étudiant sérieux. Un seul reproche : la présentation peu pratique avec deux entrées distinctes pour chaque plante."
+  },
+  {
+    "id": 239,
+    "title": "Gentians.",
+    "author": "Kohlein. F.",
+    "publisher": "",
+    "date": "1991",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Livre agréable et facile à lire, fournissant des détails sur les habitats et les besoins culturaux de tous les membres de ce genre, avec de brèves notes sur les autres membres de la famille."
+  },
+  {
+    "id": 240,
+    "title": "Glossary of Indian Medicinal Plants (Including the Supplement).",
+    "author": "Chopra. R. N., Nayar. S. L. and Chopra. I. C.",
+    "publisher": "",
+    "date": "1986",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Détails très succincts sur les usages médicinaux des plantes, avec une large gamme de références et des détails sur les recherches concernant la chimie des plantes. Pas pour le lecteur occasionnel."
+  },
+  {
+    "id": 241,
+    "title": "Tibetan Medicinal Plants",
+    "author": "Tsarong. Tsewang. J.",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit guide de poche agréable sur le sujet, avec des photographies de 95 espèces et de brèves remarques sur leurs usages."
+  },
+  {
+    "id": 242,
+    "title": "Correspondence from Allium NCCPG collection",
+    "author": "Davies. P.",
+    "publisher": "",
+    "date": "1997",
+    "isbn": "",
+    "rating": 1,
+    "comments": "Lettre datée du 21/01/97, apportant des informations complémentaires sur les espèces d’*Allium*."
+  },
+  {
+    "id": 243,
+    "title": "Medicinal Plants of Nepal",
+    "author": "",
+    "publisher": "",
+    "date": "1993",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Détails succincts sur les propriétés médicinales des plantes népalaises, incluant les espèces cultivées et quelques herbes importées."
+  },
+  {
+    "id": 244,
+    "title": "Herbs",
+    "author": "Phillips. R. & Foy. N.",
+    "publisher": "",
+    "date": "1990",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Traite de tous types d’herbes, y compris les plantes médicinales, culinaires, aromatiques et tinctoriales. Excellentes photographies accompagnées d’informations assez complètes sur chaque plante."
+  },
+  {
+    "id": 245,
+    "title": "Scented Flora of the World.",
+    "author": "Genders. R.",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Ouvrage exhaustif et excellent sur les plantes aromatiques, mentionnant quelques autres usages et des détails culturaux succincts. Aucune illustration."
+  },
+  {
+    "id": 246,
+    "title": "AM",
+    "author": "Radio 4",
+    "publisher": "",
+    "date": "1997",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Brève information diffusée dans l’émission matinale « AM » de Radio 4, le 15/10/97."
+  },
+  {
+    "id": 247,
+    "title": "The New Plantsman. Volume 4.",
+    "author": "Knees. S.",
+    "publisher": "",
+    "date": "1997",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Quelques articles intéressants, notamment sur Berberdopsis corallina et les espèces de Tropaeolum."
+  },
+  {
+    "id": 248,
+    "title": "New Scientist",
+    "author": "Anderson. A.",
+    "publisher": "",
+    "date": "1997",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Brève information sur deux plantes de réhabilitation des sols, Atropa belladonna et Solanum nigrum."
+  },
+  {
+    "id": 249,
+    "title": "Wisterias: a comprehensive guide.",
+    "author": "Valder. P.",
+    "publisher": "",
+    "date": "1995",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Informations et photographies excellentes sur ce genre, avec quelques indications sur leurs usages."
+  },
+  {
+    "id": 250,
+    "title": "The Gardener's Guide to Growing Peonies.",
+    "author": "Page. M.",
+    "publisher": "",
+    "date": "1997",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Petit ouvrage agréable sur le genre, fournissant des informations sur leur culture et quelques détails sur leurs usages."
+  },
+  {
+    "id": 251,
+    "title": "The Gardener's Guide to Growing Hostas",
+    "author": "Grenfell. Diana",
+    "publisher": "",
+    "date": "1996",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Couvre excellemment ce genre, bien que centré principalement sur les cultivars et peu sur les usages des plantes."
+  },
+  {
+    "id": 252,
+    "title": "Scientific American August 1998",
+    "author": "-",
+    "publisher": "",
+    "date": "1998",
+    "isbn": "",
+    "rating": 2,
+    "comments": "Article intéressant sur l’utilisation des halophytes comme cultures alimentaires commerciales dans les zones désertiques côtières. Manque cependant de détails sur les espèces utilisées et évalue davantage leur valeur comme aliment pour le bétail que pour l’alimentation humaine directe."
+  },
+  {
+    "id": 253,
+    "title": "The Garden Volume 123",
+    "author": "Hodgson I. (Editor)",
+    "publisher": "",
+    "date": "1998",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Articles sur les espèces de Fuchsia et les cultivars de mûres."
+  },
+  {
+    "id": 254,
+    "title": "The Encyclopedia of Medicinal Plants",
+    "author": "Chevallier. A.",
+    "publisher": "",
+    "date": "1996",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent guide de plus de 500 des herbes médicinales les plus connues à travers le monde."
+  },
+  {
+    "id": 255,
+    "title": "Solgar New Product Information - Rhodiola Vegicaps.",
+    "author": "Solgar Vitamins",
+    "publisher": "",
+    "date": "1998",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Fiche d’information de Solgar Vitamins sur l’usage médicinal de Rhodiola rosea."
+  },
+  {
+    "id": 256,
+    "title": "Food Plants of Coastal First Peoples",
+    "author": "Turner. N. J.",
+    "publisher": "",
+    "date": "1995",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Petit manuel excellent sur les plantes alimentaires indigènes de l’Ouest canadien. Bonnes descriptions des plantes et de leurs usages, avec photos en couleur de la plupart d’entre elles."
+  },
+  {
+    "id": 257,
+    "title": "Native American Ethnobotany",
+    "author": "Moerman. D.",
+    "publisher": "",
+    "date": "1998",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Guide très complet mais concis sur les usages indigènes des plantes. Bibliographie excellente, entièrement référencée pour chaque plante, offrant une voie vers des informations complémentaires. Non destiné au lecteur occasionnel."
+  },
+  {
+    "id": 258,
+    "title": "The Garden. Volume 124. 1999.",
+    "author": "RHS. Wisley, Surrey.",
+    "publisher": "",
+    "date": "1999",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Bulletin mensuel de la RHS contenant des articles sur les Erythroniums."
+  },
+  {
+    "id": 259,
+    "title": "Eco-Friendly House Plants.",
+    "author": "Wolverton. B. C.",
+    "publisher": "",
+    "date": "1996",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Guide excellent sur la pollution intérieure et les plantes capables d’y remédier. La plupart des plantes ne sont pas rustiques en extérieur dans les zones tempérées, bien que certaines espèces puissent être cultivées dehors."
+  },
+  {
+    "id": 260,
+    "title": "Conservatory and Indoor Plants Volumes 1 & 2",
+    "author": "Phillips. R. & Rix. M.",
+    "publisher": "",
+    "date": "1998",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellentes photographies de plus de 1 100 espèces et cultivars, avec leurs habitudes et détails culturaux, ainsi que quelques usages des plantes. De nombreuses espèces sont trop tendres pour être cultivées en extérieur en Grande-Bretagne, mais beaucoup peuvent l’être."
+  },
+  {
+    "id": 261,
+    "title": "Legumes of Northern Eurasia",
+    "author": "Yakovlev. G. Sytin. A. & Roskov. Yu.",
+    "publisher": "",
+    "date": "1996",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Réservé aux universitaires, liste des espèces poussant en Eurasie du Nord avec des détails succincts sur leur habitat, leur répartition, leurs usages, etc."
+  },
+  {
+    "id": 262,
+    "title": "Passion Flowers",
+    "author": "Vanderplank. J.",
+    "publisher": "",
+    "date": "1991",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent ouvrage sur les passiflores, fournissant des informations sur les espèces rustiques et la culture des moins rustiques en serre, etc. Manque parfois de précisions sur la rusticité. Photographies excellentes."
+  },
+  {
+    "id": 263,
+    "title": "Maca.htm",
+    "author": "Raintree Nutrition Inc.",
+    "publisher": "",
+    "date": "1999",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Site web offrant de nombreuses informations sur Lepidium meyenii."
+  },
+  {
+    "id": 264,
+    "title": "Vegetables",
+    "author": "Phillips. R. & Rix. M.",
+    "publisher": "",
+    "date": "1995",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Livre agréable et facile à lire, avec de bonnes informations et une excellente collection de photographies de légumes du monde entier, incluant de nombreuses espèces rares."
+  },
+  {
+    "id": 265,
+    "title": "Flora of the Sydney Region",
+    "author": "Carolin. R. & Tindale. M.",
+    "publisher": "",
+    "date": "1993",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Flore concise avec peu d’informations au-delà d’une clé extensive, des descriptions d’espèces et des indications très brèves sur l’habitat."
+  },
+  {
+    "id": 266,
+    "title": "Flora of China",
+    "author": "",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Version en ligne de la flore – excellente ressource fournissant des informations de base sur l’habitat et certains usages."
+  },
+  {
+    "id": 267,
+    "title": "Bamboos of Bhutan",
+    "author": "Stapleton. C.",
+    "publisher": "",
+    "date": "1994",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Petit livret excellent sur les bambous sauvages et cultivés pour l’alimentation et les matières premières au Bhoutan. Très bon guide d’identification."
+  },
+  {
+    "id": 268,
+    "title": "The Encyclopedia of Herbs and Herbalism",
+    "author": "Stuart. M. (Editor)",
+    "publisher": "",
+    "date": "1979",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Herboristerie excellente avec des informations concises et pertinentes sur plus de 400 herbes."
+  },
+  {
+    "id": 269,
+    "title": "Handbook of Energy Crops",
+    "author": "Duke. J.",
+    "publisher": "",
+    "date": "1983",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Publié uniquement sur Internet, offre d’excellentes informations sur un large éventail de plantes."
+  },
+  {
+    "id": 270,
+    "title": "Flora of N. America",
+    "author": "",
+    "publisher": "",
+    "date": "0",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Version en ligne de la flore avec une excellente description de la plante incluant une brève mention de ses usages."
+  },
+  {
+    "id": 271,
+    "title": "Campanulas - A Gardener's Guide.",
+    "author": "Lewis. P. & Lynch. M.",
+    "publisher": "",
+    "date": "1998",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Compte rendu très accessible d’environ 150 membres du genre, ainsi que de leurs hybrides et cultivars, couramment cultivés dans les jardins. Excellentes photographies de nombreuses espèces."
+  },
+  {
+    "id": 272,
+    "title": "Plants and People of Nepal",
+    "author": "Manandhar. N. P.",
+    "publisher": "",
+    "date": "2002",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Excellent ouvrage couvrant plus de 1 500 espèces de plantes utiles du Népal, avec des informations sur la géographie et les peuples du pays. Bonnes descriptions des plantes accompagnées de notes succinctes sur leurs usages."
+  },
+  {
+    "id": 273,
+    "title": "Clematis - The Genus",
+    "author": "Grey-Wilson. C.",
+    "publisher": "",
+    "date": "2000",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Guide concis et superbement illustré de toutes les espèces connues de Clematis."
+  },
+  {
+    "id": 274,
+    "title": "Illustrated Flora of North Central Texas",
+    "author": "Diggs, Jnr. G.M.; Lipscomb. B. L. & O'Kennon. R. J",
+    "publisher": "",
+    "date": "1999",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Flore excellente, également disponible en ligne."
+  },
+  {
+    "id": 275,
+    "title": "Flora of Japan",
+    "author": "",
+    "publisher": "",
+    "date": "0",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Version en ligne de la flore – excellente ressource."
+  },
+  {
+    "id": 276,
+    "title": "Flora of California",
+    "author": "",
+    "publisher": "",
+    "date": "0",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Base de données en ligne de la flore californienne, fournissant des détails sur les habitats des plantes et des photographies."
+  },
+  {
+    "id": 277,
+    "title": "Plants Database",
+    "author": "",
+    "publisher": "",
+    "date": "0",
+    "isbn": "",
+    "rating": 5,
+    "comments": "Base de données en ligne avec une excellente collection de fiches sur les plantes indigènes d’Amérique du Nord."
+  },
+  {
+    "id": 278,
+    "title": "Wattleseed",
+    "author": "Lister. P.",
+    "publisher": "",
+    "date": "0",
+    "isbn": "",
+    "rating": 3,
+    "comments": "Article très intéressant sur Internet concernant les usages aborigènes du genre Acacia en Australie."
+  },
+  {
+    "id": 279,
+    "title": "Medicinal Plants in the Republic of Korea",
+    "author": "",
+    "publisher": "",
+    "date": "1998",
+    "isbn": "",
+    "rating": 4,
+    "comments": "Excellent ouvrage avec des détails succincts sur les usages médicinaux des plantes, incluant des références à des essais scientifiques. Toutes les plantes sont décrites, illustrées et accompagnées de brèves indications sur leur habitat."
+  },
+  {
+    "id": 0,
+    "title": "Référence inconnue (id 0)",
+    "author": "",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Cité [0] dans les textes mais absent de la bibliographie du dump — à compléter."
+  },
+  {
+    "id": 281,
+    "title": "Référence inconnue (id 281)",
+    "author": "",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Cité [281] dans les textes mais absent de la bibliographie du dump — à compléter."
+  },
+  {
+    "id": 294,
+    "title": "Référence inconnue (id 294)",
+    "author": "",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Cité [294] dans les textes mais absent de la bibliographie du dump — à compléter."
+  },
+  {
+    "id": 299,
+    "title": "Référence inconnue (id 299)",
+    "author": "",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Cité [299] dans les textes mais absent de la bibliographie du dump — à compléter."
+  },
+  {
+    "id": 621,
+    "title": "Référence inconnue (id 621)",
+    "author": "",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Cité [621] dans les textes mais absent de la bibliographie du dump — à compléter."
+  },
+  {
+    "id": 1599,
+    "title": "Référence inconnue (id 1599)",
+    "author": "",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Cité [1599] dans les textes mais absent de la bibliographie du dump — à compléter."
+  },
+  {
+    "id": 1888,
+    "title": "Référence inconnue (id 1888)",
+    "author": "",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Cité [1888] dans les textes mais absent de la bibliographie du dump — à compléter."
+  },
+  {
+    "id": 2440,
+    "title": "Référence inconnue (id 2440)",
+    "author": "",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Cité [2440] dans les textes mais absent de la bibliographie du dump — à compléter."
+  },
+  {
+    "id": "K",
+    "title": "Ken Fern — communication personnelle",
+    "author": "K. Fern",
+    "publisher": "",
+    "date": "",
+    "isbn": "",
+    "rating": null,
+    "comments": "Note personnelle de Ken Fern (fondateur de PFAF), signalée [K] dans les textes."
+  }
+]

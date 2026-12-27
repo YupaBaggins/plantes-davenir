@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "plant.schema.json",
+  "title": "Fiche plante — base Plantes d'Avenir (PFAF traduite en français)",
+  "description": "Schéma d'une fiche de plants/<slug>.json (aussi une ligne de plants.jsonl.gz, et la colonne data de plants.sqlite). Établi par énumération exhaustive des 7 417 fiches de la version 1.0.0 de la base. Note 2026-12-27 : frost_tender (morphology + site.flags) a été supprimé de la base (champ incohérent avec hardiness_zone) — il est donc absent de ce schéma ; les exports antérieurs à cette date peuvent encore le contenir. Conventions de valeurs vides : (1) champ ABSENT = clé absente de l'objet (ex. common_name_src, présent dans 1 026 fiches seulement) ; (2) null = clé présente à null (ex. morphology.leaf_fall, site.wind) = valeur non renseignée dans la source ; (3) \"\" = texte vide (ex. common_name sans nom français) ; (4) sentinelles numériques : morphology.hardiness_zone = 0 et height_m/width_m = 0 signifient NON RENSEIGNÉ (pas une vraie zone 0 ni une plante de 0 m) ; (5) listes vides = section sans contenu. En SQL, null et absent se ressemblent (NULL) : la distinction fine se lit dans la colonne data / plants.jsonl.gz.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "latin_name", "slug", "family", "author", "common_name", "common_name_en",
+    "common_synonyms", "latin_synonyms", "habitat", "geography", "plant_type",
+    "pollinators", "ratings", "morphology", "phenology", "site", "uses_tags",
+    "infos", "references", "original_comment", "last_update", "record_checked"
+  ],
+  "properties": {
+    "latin_name": { "type": "string", "description": "Nom latin (binomial), ex. 'Allium sativum'. Clé métier stable avec slug." },
+    "slug": { "type": "string", "description": "Identifiant stable : nom latin en minuscules, espaces -> tirets. Nom du fichier source et clé primaire dans plants.sqlite." },
+    "family": { "type": "string", "description": "Famille botanique, ex. 'Alliaceae'. '' si non renseigné." },
+    "author": { "type": "string", "description": "Authority botanique, ex. 'L.'." },
+    "common_name": { "type": "string", "description": "Nom commun français. '' = pas de nom français connu (4 471 fiches en 1.0.0)." },
+    "common_name_en": { "type": "string", "description": "Nom commun anglais. '' si absent." },
+    "common_synonyms": { "type": "string", "description": "Noms communs synonymes, séparés par des virgules. '' si aucun." },
+    "latin_synonyms": { "type": "string", "description": "Synonymes latins. Toujours '' en 1.0.0 (champ legacy inutilisé), conservé pour stabilité de schéma." },
+    "habitat": { "type": "string", "description": "Texte libre FR. '' si non renseigné." },
+    "geography": { "type": "string", "description": "Texte libre FR, avec références [n] inline. '' si non renseigné." },
+    "plant_type": { "type": "string", "description": "Type morphologique/cycle de vie FR, valeur legacy parfois composée : 'Vivace', 'Liane vivace', 'Annuelle/bisannuelle'… '' si non renseigné (77 fiches)." },
+    "pollinators": { "type": "string", "description": "Texte libre FR. '' si non renseigné." },
+    "ratings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["overall", "edibility", "medicinal", "other_uses"],
+      "properties": {
+        "overall": { "type": "integer", "minimum": 0, "maximum": 5, "description": "Note globale PFAF 1-5 (0 = sans note). Appréciation, pas une mesure." },
+        "edibility": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "medicinal": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "other_uses": { "type": "integer", "minimum": 0, "maximum": 5 }
+      }
+    },
+    "morphology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["leaf_fall", "growth_rate", "flower_type", "height_m", "width_m", "hardiness_zone", "hardiness", "self_fertile"],
+      "properties": {
+        "leaf_fall": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }], "description": "Feuillage : null = non renseigné (4 001 fiches en 1.0.0)." },
+        "growth_rate": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }], "description": "Croissance : null = non renseigné (6 182 fiches)." },
+        "flower_type": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }] },
+        "height_m": { "type": "number", "description": "Hauteur en mètres. 0 = NON RENSEIGNÉ (sentinelle legacy), pas une plante de 0 m." },
+        "width_m": { "type": "number", "description": "Largeur en mètres. 0 = NON RENSEIGNÉ." },
+        "hardiness_zone": { "type": "integer", "minimum": 0, "description": "Zone de rusticité USDA. 0 = INCONNUE (2 538 fiches en 1.0.0) — à exclure des filtres de zone, ce n'est pas une zone 0." },
+        "hardiness": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }], "description": "Mirror de hardiness_zone : code '0' = inconnue." },
+        "self_fertile": { "type": ["boolean", "null"], "description": "Autofertile. Doublon de site.flags.self_fertile." }
+      }
+    },
+    "phenology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["flowering_time", "seed_ripens", "in_leaf"],
+      "properties": {
+        "flowering_time": { "type": "string", "description": "Mois de floraison, texte libre. '' si non renseigné." },
+        "seed_ripens": { "type": "string" },
+        "in_leaf": { "type": "string" }
+      }
+    },
+    "site": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["soil", "moisture", "shade", "ph", "wind", "flags"],
+      "properties": {
+        "soil": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }] },
+        "moisture": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }] },
+        "shade": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }] },
+        "ph": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }] },
+        "wind": { "anyOf": [{ "$ref": "#/$defs/codeField" }, { "type": "null" }], "description": "null = non renseigné (6 351 fiches)." },
+        "flags": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["self_fertile", "heavy_clay", "well_drained", "poor_soil", "drought", "pollution", "acid", "alkaline", "saline", "cultivated", "scented", "nitrogen_fixer", "wildlife", "woodland", "meadow", "wall", "cultivars", "cultivars_in_cultivation", "pull_out", "record_checked"],
+          "properties": {
+            "self_fertile": { "type": "boolean" },
+            "heavy_clay": { "type": "boolean", "description": "Tolère les sols argileux lourds." },
+            "well_drained": { "type": "boolean" },
+            "poor_soil": { "type": "boolean", "description": "Tolère les sols pauvres." },
+            "drought": { "type": "boolean", "description": "Tolère la sécheresse." },
+            "pollution": { "type": "boolean" },
+            "acid": { "type": "boolean" },
+            "alkaline": { "type": "boolean" },
+            "saline": { "type": "boolean", "description": "Tolère le sel." },
+            "cultivated": { "type": "boolean" },
+            "scented": { "type": "boolean" },
+            "nitrogen_fixer": { "type": "boolean" },
+            "wildlife": { "type": "boolean", "description": "Intérêt faune." },
+            "woodland": { "type": "boolean", "description": "Sous-bois." },
+            "meadow": { "type": "boolean", "description": "Prairie." },
+            "wall": { "type": "boolean", "description": "Rocaille/murs." },
+            "cultivars": { "type": "boolean" },
+            "cultivars_in_cultivation": { "type": "boolean" },
+            "pull_out": { "type": ["boolean", "null"] },
+            "record_checked": { "type": ["boolean", "null"] }
+          }
+        }
+      }
+    },
+    "uses_tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Slugs d'usage (clés de use_tags.json). Liste vide possible. Dans plants.sqlite : table plant_uses_tag."
+    },
+    "references": {
+      "type": "array",
+      "items": { "type": "integer" },
+      "description": "Ids STABLES de references.json citées par la fiche. Ne pas renuméroter. Le '[K]' (Ken Fern, comm. pers.) apparaît dans les textes, pas dans cette liste. Dans plants.sqlite : table plant_reference (reference_id en TEXT, 'K' inclus côté table references)."
+    },
+    "infos": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["known_hazards", "edibility", "medicinal", "other_uses", "cultivation", "propagation"],
+      "properties": {
+        "known_hazards": { "$ref": "#/$defs/infoSection" },
+        "edibility": { "$ref": "#/$defs/infoSection" },
+        "medicinal": { "$ref": "#/$defs/infoSection" },
+        "other_uses": { "$ref": "#/$defs/infoSection" },
+        "cultivation": { "$ref": "#/$defs/infoSection" },
+        "propagation": { "$ref": "#/$defs/infoSection" }
+      },
+      "description": "6 sections de phrases FR dans l'ordre d'origine. Les références bibliographiques sont ÉCRITES DANS LE TEXTE : [146], [2, 9, 14], [200, K]. Liste vide = section sans contenu."
+    },
+    "original_comment": {
+      "type": "string",
+      "description": "Commentaire ORIGINAL ANGLAIS de la fiche PFAF legacy, conservé brut pour fidélité/archive. Non traduit, non indexé dans la recherche plein texte de plants.sqlite."
+    },
+    "last_update": { "type": "string", "description": "Date de dernière mise à jour legacy. '' en 1.0.0." },
+    "record_checked": { "type": ["boolean", "null"], "description": "Fiche vérifiée (legacy). null en 1.0.0." },
+    "common_name_src": {
+      "type": "object",
+      "description": "ABSENT dans la plupart des fiches (présent dans 1 026/7 417 en 1.0.0) : provenance du nom commun français quand elle a été collectée.",
+      "properties": {
+        "sources": { "type": "array", "items": { "type": "string" }, "description": "ex. ['gbif', 'wikidata']" },
+        "confiance": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "codeField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "fr"],
+      "properties": {
+        "code": { "type": "string", "description": "Code legacy (décodage dans glossary.json de la base source)." },
+        "fr": { "type": "string", "description": "Libellé français." }
+      },
+      "description": "Champ à code legacy : {code, fr}."
+    },
+    "infoSection": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Liste de phrases FR (strings), dans l'ordre d'origine. Références [n] / [K] inline dans le texte."
+    }
+  }
+}
